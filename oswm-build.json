@@ -2,11 +2,11 @@
   "schema_version": 1,
   "build_contract": 1,
   "node": "Curitiba",
-  "generated_at": "2026-11-26T18:30:38Z",
-  "mode": "generate",
+  "generated_at": "2026-11-29T16:33:59Z",
+  "mode": "rebuild",
   "core": {
     "repository": "kauevestena/oswm_codebase",
-    "sha": "6f811852641f5dfab29d522535556999c683d8eb"
+    "sha": "b4d81da73d73a92cbbcd57666ff484f3eb64b007"
   },
   "runtime": {
     "schema_version": 1,

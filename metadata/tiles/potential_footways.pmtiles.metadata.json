@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-11-27T17:35:46+00:00",
+    "updated": "2026-11-29T16:30:09+00:00",
     "node_registry": {
       "Data Fetching": "2026-11-25T21:22:46Z",
-      "Data Pre-Processing": "2026-11-26T18:05:44Z",
+      "Data Pre-Processing": "2026-11-29T16:25:26Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-11-26T18:20:36Z",
+      "Statistical Charts": "2026-11-29T16:30:09Z",
       "Wiki check for keys": "2026-11-22T16:15:54Z",
-      "Data Quality Tool": "2026-11-26T18:07:06Z",
+      "Data Quality Tool": "2026-11-29T16:26:30Z",
       "Versioning Data": "2026-11-22T16:13:11Z",
-      "Completeness Analysis": "2026-11-26T18:20:21Z",
+      "Completeness Analysis": "2026-11-29T16:29:58Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "6f811852641f5dfab29d522535556999c683d8eb",
-      "Pipeline Success": "2026-11-27T17:35:46Z"
+      "Pipeline Success": "2026-11-28T16:19:24Z"
     }
   },
   "lineage": {
@@ -103,11 +103,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-11-27T17:35:46+00:00",
+    "generated_at": "2026-11-29T16:30:09+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "6f811852641f5dfab29d522535556999c683d8eb",
-      "commit_date": "2026-11-10T21:33:14-03:00"
+      "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
+      "commit_date": "2026-11-28T15:11:44-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -118,10 +118,10 @@
     "download_url": "https://kauevestena.github.io/opensidewalkmap_beta/data/tiles/potential_footways.pmtiles",
     "media_type": "application/vnd.pmtiles",
     "format": "PMTiles",
-    "byte_size": 10171524,
+    "byte_size": 10171161,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "6e2c0bdd84bfddfe2390fcef58c0d5a2b0b48cbf0a0391642f589f0fae871c2a"
+      "value": "e23604c0df7b87aed625082feee4464b1335ac4b87d07ab81eef50c3faca13ed"
     }
   },
   "links": [

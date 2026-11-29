@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-11-27T17:35:46+00:00",
+    "updated": "2026-11-29T16:30:09+00:00",
     "node_registry": {
       "Data Fetching": "2026-11-25T21:22:46Z",
-      "Data Pre-Processing": "2026-11-26T18:05:44Z",
+      "Data Pre-Processing": "2026-11-29T16:25:26Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-11-26T18:20:36Z",
+      "Statistical Charts": "2026-11-29T16:30:09Z",
       "Wiki check for keys": "2026-11-22T16:15:54Z",
-      "Data Quality Tool": "2026-11-26T18:07:06Z",
+      "Data Quality Tool": "2026-11-29T16:26:30Z",
       "Versioning Data": "2026-11-22T16:13:11Z",
-      "Completeness Analysis": "2026-11-26T18:20:21Z",
+      "Completeness Analysis": "2026-11-29T16:29:58Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "6f811852641f5dfab29d522535556999c683d8eb",
-      "Pipeline Success": "2026-11-27T17:35:46Z"
+      "Pipeline Success": "2026-11-28T16:19:24Z"
     }
   },
   "lineage": {
@@ -103,11 +103,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-11-27T17:35:46+00:00",
+    "generated_at": "2026-11-29T16:30:09+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "6f811852641f5dfab29d522535556999c683d8eb",
-      "commit_date": "2026-11-10T21:33:14-03:00"
+      "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
+      "commit_date": "2026-11-28T15:11:44-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -119,10 +119,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/tiles/crossings.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 2632727,
+      "byte_size": 2639204,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "229fe7a24c12e37f23312a22cc66c7b69f9ffed06b967cd05b241133b946a3b4"
+        "value": "bdd5dae75c6f7b3c15bcf6c570b688ccf2a3413da2f478847a5bad5434c17dff"
       }
     },
     {
@@ -131,10 +131,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/tiles/informal_footways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 4643808,
+      "byte_size": 4642641,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "b139e1247f76e82d5f3e28fa9fca6b2637a6a257140b6215fc00c10a26161698"
+        "value": "68011c9c481cf8ed118acb3201e8d4f0dec2f7bebf685d7945639a6da8e14398"
       }
     },
     {
@@ -143,10 +143,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/tiles/kerbs.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 2069397,
+      "byte_size": 2074659,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "0588ee6d6f9635267c76c0b6a15869167afb2a41d379675c6febcdb3cddfa514"
+        "value": "dde5290dd50a4023557e4b0bf78458041e1b6114313c9383b12f68bdf2484055"
       }
     },
     {
@@ -155,10 +155,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/tiles/main_footways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 38626437,
+      "byte_size": 38630785,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "3de1351da73dce62e4c5acc62322ae9c6da1e74a98d2c4fc5f343f4908449594"
+        "value": "dbeee95808a201e73b17bfad3a596e135adb5900cda3fe380b7288bdc280fb1c"
       }
     },
     {
@@ -167,10 +167,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/tiles/pedestrian_areas.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 1155568,
+      "byte_size": 1155639,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "49f1b1c261a2055991942d7352b832dc912a99ef6289cbcf544558c310375dcd"
+        "value": "09935da94884975fd54eabcdd4fb6181ab51b2c34641161e96ff172ec0ee4b2a"
       }
     },
     {
@@ -179,10 +179,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/tiles/potential_footways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 10171524,
+      "byte_size": 10171161,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "6e2c0bdd84bfddfe2390fcef58c0d5a2b0b48cbf0a0391642f589f0fae871c2a"
+        "value": "e23604c0df7b87aed625082feee4464b1335ac4b87d07ab81eef50c3faca13ed"
       }
     },
     {
@@ -191,10 +191,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/tiles/sidewalks.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 12612777,
+      "byte_size": 12631171,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "77737896ddd846789dbe784159cb7db3c4650752f5070b3875d9449a60befe9e"
+        "value": "cec1b163bcf5f1fefde6765ea99a90de844430dd15eb1a2f958a2189cc4f4a40"
       }
     },
     {
@@ -203,10 +203,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/tiles/stairways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 2061001,
+      "byte_size": 2061268,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "3e5af44b03f35b89cbe702e175959f3c546426bd44a084ade560567f169403ff"
+        "value": "3d94358ba3e1c5c811f6fb3be0f7ecf6ed3c0b31c81047a86470111a696e442d"
       }
     },
     {
@@ -218,7 +218,7 @@
       "byte_size": 1648,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "5946c2802c3cbdfdf5d4621b0cad2d4277d92a1fa12e89e3270e78e615e54812"
+        "value": "18ebcdb69b0dfc8f2779a0f2f791a527cf59aed1cfd606df840fbd84e2f559b7"
       }
     }
   ],
