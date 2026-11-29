@@ -65,19 +65,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-11-29T16:30:09+00:00",
+    "updated": "2026-11-29T16:58:00+00:00",
     "node_registry": {
       "Data Fetching": "2026-11-25T21:22:46Z",
-      "Data Pre-Processing": "2026-11-29T16:25:26Z",
+      "Data Pre-Processing": "2026-11-29T16:55:48Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-11-29T16:30:09Z",
-      "Wiki check for keys": "2026-11-22T16:15:54Z",
-      "Data Quality Tool": "2026-11-29T16:26:30Z",
-      "Versioning Data": "2026-11-22T16:13:11Z",
+      "Statistical Charts": "2026-11-29T16:56:02Z",
+      "Wiki check for keys": "2026-11-29T16:58:00Z",
+      "Data Quality Tool": "2026-11-29T16:55:55Z",
+      "Versioning Data": "2026-11-29T16:55:44Z",
       "Completeness Analysis": "2026-11-29T16:29:58Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
-      "OSWM Codebase Revision": "6f811852641f5dfab29d522535556999c683d8eb",
-      "Pipeline Success": "2026-11-28T16:19:24Z"
+      "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
+      "Pipeline Success": "2026-11-29T16:33:59Z"
     }
   },
   "lineage": {
@@ -100,7 +100,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-11-29T16:30:09+00:00",
+    "generated_at": "2026-11-29T16:58:00+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
@@ -116,10 +116,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/updates/versioning/crossings_versioning.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 136427,
+      "byte_size": 136251,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "edd58e10a4f9f321279ac53f7b8ba2efbdd531950536ec0ee198b92ce36c7374"
+        "value": "db6420a1507879a3dcf14c1322e02e9e89554d4c012f04a7e2fca3662c22b1a7"
       }
     },
     {
@@ -128,10 +128,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/updates/versioning/kerbs_versioning.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 177087,
+      "byte_size": 177030,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "a3cb9860c78e1b8c94a4a596330ada638ab4998895265a6a7ecdfdb1206da996"
+        "value": "cffd9541ccad4c65b64eccbd9963ff551c8516096911205ec47d6e1a8df1b5dc"
       }
     },
     {
@@ -140,10 +140,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/updates/versioning/other_footways_versioning.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 396996,
+      "byte_size": 396272,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e029a3ad3db748ddb987ecf845a3aeb01d8d1a149e6f7104026c6611372f4bd8"
+        "value": "00f786ede6f887e7b6e63f44b5522f35ea1ae2f4b10369b2f0f831485d83e59a"
       }
     },
     {
@@ -152,10 +152,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/updates/versioning/sidewalks_versioning.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 472789,
+      "byte_size": 473974,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "5e061c1cc9c76652974a6b0589ddeb3de5d79b59eef827d2904b687e75d56922"
+        "value": "221a75b71b86c8e9a42175258f8666a34b12db6dfc181ca21402194f145ba1c9"
       }
     }
   ],

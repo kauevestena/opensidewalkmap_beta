@@ -1,5 +1,6 @@
 {
     "sidewalks": [
+        "foot:conditional",
         "check_date:smoothness",
         "check_date:lit"
     ],
