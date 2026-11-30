@@ -1,28 +1,15 @@
 [
     {
-        "id": 192589267,
-        "user": "Vinicius Moraes",
-        "uid": 7920187,
-        "comment": "Melhorias e atualizações diversas de tags, relações e praças, com inclusão de novos caminhos e preferido o uso da tag highway=footway onde aplicável",
-        "created_at": "2026-11-28T17:36:58Z",
-        "changeset_changes_count": 364,
-        "oswm_changes_count": 44,
-        "changes_count": 364,
-        "additions": 10,
-        "modifications": 34,
-        "deletions": 0
-    },
-    {
-        "id": 192583787,
-        "user": "Vinicius Moraes",
-        "uid": 7920187,
-        "comment": "Restrição de acesso às vias Alcino Guanabara e Oliveira Viana em decorrência de obras: acesso local permitido à moradores; acesso a pé e bicicleta garantidos",
-        "created_at": "2026-11-28T15:03:35Z",
-        "changeset_changes_count": 8,
-        "oswm_changes_count": 2,
-        "changes_count": 8,
-        "additions": 1,
-        "modifications": 1,
+        "id": 192639362,
+        "user": "raldite",
+        "uid": 8774881,
+        "comment": "atualização de vias",
+        "created_at": "2026-11-29T23:08:06Z",
+        "changeset_changes_count": 23,
+        "oswm_changes_count": 6,
+        "changes_count": 23,
+        "additions": 6,
+        "modifications": 0,
         "deletions": 0
     }
 ]

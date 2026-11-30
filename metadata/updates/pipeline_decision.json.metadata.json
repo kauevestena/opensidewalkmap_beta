@@ -84,10 +84,10 @@
     "download_url": "https://kauevestena.github.io/opensidewalkmap_beta/data/updates/pipeline_decision.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 367,
+    "byte_size": 353,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "cd246afbdaa5e26ed026de1b8e3d7f666e53c51ac0c2c01e29e2ffa96655005a"
+      "value": "b9c6a0bc45f7e0710c59acffd9244b2d90634e601d7665d225fe6f7f77845158"
     }
   },
   "links": [

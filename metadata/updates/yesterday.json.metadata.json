@@ -84,10 +84,10 @@
     "download_url": "https://kauevestena.github.io/opensidewalkmap_beta/data/updates/yesterday.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 1007,
+    "byte_size": 357,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "d6a7dbe83a84a277885deabc5b44ed6e5e8b19fb762e6e9c2abd573189218d3a"
+      "value": "529caf264e56b215faa60d8d318478f2f7b2807a4a0e2ad4aa45401d754edf36"
     }
   },
   "links": [
