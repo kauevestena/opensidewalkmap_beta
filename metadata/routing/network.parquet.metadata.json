@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-11-29T16:58:00+00:00",
+    "updated": "2026-12-03T09:43:59+00:00",
     "node_registry": {
-      "Data Fetching": "2026-11-25T21:22:46Z",
-      "Data Pre-Processing": "2026-11-29T16:55:48Z",
+      "Data Fetching": "2026-12-01T20:58:13Z",
+      "Data Pre-Processing": "2026-12-03T09:38:41Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-11-29T16:56:02Z",
+      "Statistical Charts": "2026-12-03T09:43:59Z",
       "Wiki check for keys": "2026-11-29T16:58:00Z",
-      "Data Quality Tool": "2026-11-29T16:55:55Z",
+      "Data Quality Tool": "2026-12-03T09:39:57Z",
       "Versioning Data": "2026-11-29T16:55:44Z",
-      "Completeness Analysis": "2026-11-29T16:29:58Z",
+      "Completeness Analysis": "2026-12-03T09:43:45Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "Pipeline Success": "2026-11-29T16:33:59Z"
+      "Pipeline Success": "2026-11-30T20:26:47Z"
     }
   },
   "lineage": {
@@ -105,7 +105,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-11-29T16:58:00+00:00",
+    "generated_at": "2026-12-03T09:43:59+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
@@ -120,10 +120,10 @@
     "download_url": "https://kauevestena.github.io/opensidewalkmap_beta/data/routing/network.parquet",
     "media_type": "application/vnd.apache.parquet",
     "format": "GeoParquet",
-    "byte_size": 1741931,
+    "byte_size": 1741304,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "35a372b4502f91aadfc529ec00f49a94e0f0b341b320c87b55e04f5754dec2c6"
+      "value": "79f06cecfdd74debdc427b6ed0fa97a9d2ab1eb9bf344218c8a9b512b03fc57f"
     }
   },
   "links": [

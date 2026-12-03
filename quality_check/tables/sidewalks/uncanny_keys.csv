@@ -21,6 +21,7 @@ osm_id,feat_type,key,value,commentary
 319847152,way,name,Rua Schiller,most sidewalks don't have an actual name
 319847153,way,name,Rua Schiller,most sidewalks don't have an actual name
 355479579,way,name,Rua Monsenhor Celso,most sidewalks don't have an actual name
+355482140,way,name,Galeria Andrade,most sidewalks don't have an actual name
 356646945,way,name,Rua Ozório Duque Estrada,most sidewalks don't have an actual name
 422430196,way,name,Praça Emirados Árabes Unidos,most sidewalks don't have an actual name
 465904594,way,name,Rua Assma Karam Geara,most sidewalks don't have an actual name
@@ -64,7 +65,6 @@ osm_id,feat_type,key,value,commentary
 1019342758,way,name,Rua Marechal Octávio Saldanha Mazza,most sidewalks don't have an actual name
 1019616100,way,name,Rua Cláudio Chatagnier,most sidewalks don't have an actual name
 1019616101,way,name,Rua Comendador Antônio Domingues de Barros,most sidewalks don't have an actual name
-1020215061,way,name,Praça Tiradentes,most sidewalks don't have an actual name
 1051274354,way,name,Travessa Nestor de Castro,most sidewalks don't have an actual name
 1051274355,way,name,Alameda Augusto Stellfeld,most sidewalks don't have an actual name
 1071178731,way,name,Rua Moysés Marcondes,most sidewalks don't have an actual name
@@ -81,6 +81,7 @@ osm_id,feat_type,key,value,commentary
 1218415019,way,name,Rua Luiz Leopoldo Landal,most sidewalks don't have an actual name
 1231760898,way,name,Rua Doutor Constante Coelho,most sidewalks don't have an actual name
 1243751462,way,name,Rua Tenente João Gomes da Silva,most sidewalks don't have an actual name
+1272133345,way,name,Galeria Andrade,most sidewalks don't have an actual name
 1508008287,way,name,Avenida Canal Belém (Marginal Leste),most sidewalks don't have an actual name
 1508008288,way,name,Avenida Canal Belém (Marginal Leste),most sidewalks don't have an actual name
 1510179295,way,name,Rua Dídimo Agapito da Veiga,most sidewalks don't have an actual name

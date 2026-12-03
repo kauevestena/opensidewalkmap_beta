@@ -65,19 +65,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-11-29T16:58:00+00:00",
+    "updated": "2026-12-03T09:43:59+00:00",
     "node_registry": {
-      "Data Fetching": "2026-11-25T21:22:46Z",
-      "Data Pre-Processing": "2026-11-29T16:55:48Z",
+      "Data Fetching": "2026-12-01T20:58:13Z",
+      "Data Pre-Processing": "2026-12-03T09:38:41Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-11-29T16:56:02Z",
+      "Statistical Charts": "2026-12-03T09:43:59Z",
       "Wiki check for keys": "2026-11-29T16:58:00Z",
-      "Data Quality Tool": "2026-11-29T16:55:55Z",
+      "Data Quality Tool": "2026-12-03T09:39:57Z",
       "Versioning Data": "2026-11-29T16:55:44Z",
-      "Completeness Analysis": "2026-11-29T16:29:58Z",
+      "Completeness Analysis": "2026-12-03T09:43:45Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "Pipeline Success": "2026-11-29T16:33:59Z"
+      "Pipeline Success": "2026-11-30T20:26:47Z"
     }
   },
   "lineage": {
@@ -100,7 +100,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-11-29T16:58:00+00:00",
+    "generated_at": "2026-12-03T09:43:59+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
@@ -119,7 +119,7 @@
       "byte_size": 350,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "de42620de500d96d1d16dee1994a002630bc48ee3c3e0604350e065bd9562520"
+        "value": "f4073cfcb38a58c6be2ae22f5934260ccd058190faadf2281e6670b60d7a6148"
       }
     },
     {
@@ -143,7 +143,7 @@
       "byte_size": 3709,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "db1a2921e76475632187f4b94706dd855b0fcd5f3543e9a603fed19e8a33919c"
+        "value": "7c0ab8f2a82ba8a672b8e7bd28cd28620cbe5d238a5bd1740c5ac74ff0e1c9e8"
       }
     },
     {
@@ -152,10 +152,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/updates/pipeline_decision.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 353,
+      "byte_size": 376,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "b9c6a0bc45f7e0710c59acffd9244b2d90634e601d7665d225fe6f7f77845158"
+        "value": "98d0a03f359f79529358c2ec4f08a344505b292ee14a44e83bb72ae7bc106b64"
       }
     },
     {
@@ -167,7 +167,7 @@
       "byte_size": 576,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "d31294cfdb27fa8964e63997acb43b454c433a582ee9ffeba3b0aac06a3bb1e5"
+        "value": "5ba0958d386663c926d54d382cce6adeef30696d182b28444874ec7e6b34f422"
       }
     },
     {
@@ -176,10 +176,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/updates/watcher_decision.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 231,
+      "byte_size": 226,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "8dc5aaa3e2c3f7d676cfa99fb6544cb2b95f4437993ccfb1e4891bb6147a082f"
+        "value": "154a19454f1f27b3819319ab86ed9531c847516ebf92642ea4add46272d09073"
       }
     },
     {
@@ -191,7 +191,7 @@
       "byte_size": 93434,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "ea50e4a7b5455bacedf02211ac25b0efbccc8cebab6bb27cb8fa4363012df776"
+        "value": "90dedb9ee2f8e50dbd00f310f2b9e3e21bfcfe1f1709c2ff84a978980ed42ea8"
       }
     },
     {
@@ -200,10 +200,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/updates/yesterday.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 357,
+      "byte_size": 410,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "529caf264e56b215faa60d8d318478f2f7b2807a4a0e2ad4aa45401d754edf36"
+        "value": "c6ed1113b32ca0425a89e803ffd4e6cdb2669be77490122b8c2d202664194f17"
       }
     }
   ],

@@ -64,6 +64,7 @@
             "Alameda Princesa Izabel",
             "Rua Schiller",
             "Rua Monsenhor Celso",
+            "Galeria Andrade",
             "Rua Ozório Duque Estrada",
             "Praça Emirados Árabes Unidos",
             "Rua Assma Karam Geara",
@@ -100,7 +101,6 @@
             "Rua Marechal Octávio Saldanha Mazza",
             "Rua Cláudio Chatagnier",
             "Rua Comendador Antônio Domingues de Barros",
-            "Praça Tiradentes",
             "Travessa Nestor de Castro",
             "Rua Moysés Marcondes",
             "Rua Alfaiate Alfredo Antônio Müller",
@@ -174,6 +174,7 @@
             "customers"
         ],
         "access": [
+            "permissive",
             "yes",
             "customers",
             "permit"
@@ -1135,6 +1136,9 @@
         "bus": [
             "no"
         ],
+        "description": [
+            "low friction"
+        ],
         "motorcar": [
             "no"
         ],
@@ -1156,13 +1160,11 @@
             "right",
             "no"
         ],
-        "description": [
-            "low friction"
-        ],
         "covered": [
             "yes"
         ],
         "level": [
+            "0",
             "-1",
             "1"
         ],
@@ -1222,8 +1224,8 @@
             "-1"
         ],
         "tunnel": [
-            "yes",
-            "building_passage"
+            "building_passage",
+            "yes"
         ],
         "handrail": [
             "no",
@@ -1457,6 +1459,9 @@
         "lcn": [
             "yes"
         ],
+        "indoor": [
+            "yes"
+        ],
         "check_date:smoothness": [
             "2025-02-05"
         ]
@@ -1524,8 +1529,7 @@
             "limited"
         ],
         "traffic_calming": [
-            "table",
-            "hump"
+            "table"
         ],
         "kerb": [
             "lowered",
@@ -1697,6 +1701,9 @@
         "addr:postcode": [
             "81280430"
         ],
+        "description": [
+            "Just a lowered kerb, not an actual ramp"
+        ],
         "source:position": [
             "Mapillary 2019-04-27"
         ],
@@ -1715,9 +1722,6 @@
         ],
         "sidewalk": [
             "both"
-        ],
-        "description": [
-            "Just a lowered kerb, not an actual ramp"
         ],
         "check_date:kerb": [
             "2024-02-29"
@@ -1771,6 +1775,7 @@
         "crossing": [
             "uncontrolled",
             "traffic_signals",
+            "zebra",
             "marked",
             "unmarked"
         ],
@@ -1839,6 +1844,7 @@
             "Rua Sanito Rocha",
             "Avenida Winston Churchill",
             "Rua Professor João Mazzarotto",
+            "Praça Tiradentes",
             "Rua José Bonifácio",
             "Rua Mateus Leme",
             "Rua João Marchesini",
@@ -1869,7 +1875,6 @@
             "Rua Mato Grosso",
             "Ciclovia Batel Parque Barigui",
             "Trilha do Bosque do Papa",
-            "Praça Tiradentes",
             "Rua Ivo Leão",
             "Rua Trinta e Um de Março - Vila Militar",
             "Rua Natálio Scuissiato",
@@ -2098,7 +2103,6 @@
             "Condomínio Belle Ville",
             "Ciclovia Parque São Lourenço - Passeio Público",
             "Galeria Suíssa",
-            "Galeria Andrade",
             "Rua Camões",
             "Rua Alferes Poli",
             "Rua Professor Plácido e Silva",
@@ -2233,6 +2237,7 @@
             "Rua Gabriel Corisco Domingues",
             "Rua Engenheiro Ademar Munhoz",
             "Rua Kellers",
+            "Praça Doutor Generoso Marques",
             "Rua Crescência Bertholdi",
             "Atalho do Posto de Saúde",
             "Rua Senador Alencar Guimarães",
@@ -2250,9 +2255,11 @@
             "Acesso Odalvo Therézio da Rocha",
             "Rua Rodrigo Faiçal Zeni",
             "Rua da Cidadania Santa Felicidade",
+            "Praça Generoso Marques",
             "Rua Lápis",
             "Rua Luiz Leopoldo Landal",
             "Rua Martha Cruz Lima Ratton",
+            "Galeria Pinheiro Lima",
             "Rua José Antônio Nichele",
             "Rua Osiris de Brito",
             "Rua Dirceu Simões de Medeiros",
@@ -2355,6 +2362,7 @@
             "Avenida República Argentina",
             "Rua Curupis",
             "Rua Curupaitis",
+            "Praça José Borges de Macedo",
             "Rua Silveira Peixoto",
             "Rua Antônio Camilo",
             "Rua Uberlândia",
@@ -2425,6 +2433,7 @@
             "Rua Bromélias",
             "Rua Affonso de Loyola e Silva Filho",
             "Rua Bom Jesus de Iguape",
+            "Galeria Andrade",
             "Rua Rodolpho Zaninelli",
             "Acesso SICRIDE/NUCRIA",
             "Rua Júlia Wanderley",
@@ -2580,7 +2589,15 @@
             "IPPUC"
         ],
         "bus": [
-            "no"
+            "no",
+            "designated|yes"
+        ],
+        "description": [
+            "Acesso Condominio Flex Accanto"
+        ],
+        "operator": [
+            "Universidade Federal do Paraná",
+            "Rumo S/A"
         ],
         "height": [
             "2"
@@ -2592,14 +2609,10 @@
         "motorcycle": [
             "no"
         ],
-        "operator": [
-            "Universidade Federal do Paraná",
-            "Rumo S/A"
-        ],
         "smoothness": [
             "excellent",
-            "intermediate",
             "good",
+            "intermediate",
             "very_horrible",
             "bad",
             "horrible",
@@ -2614,9 +2627,6 @@
         ],
         "railway": [
             "abandoned"
-        ],
-        "description": [
-            "Acesso Condominio Flex Accanto"
         ],
         "covered": [
             "yes",
@@ -2777,6 +2787,10 @@
         "destination": [
             "Acesso CEASA"
         ],
+        "area": [
+            "yes",
+            "no"
+        ],
         "tunnel": [
             "yes",
             "building_passage"
@@ -2794,10 +2808,6 @@
             "yes",
             "0%",
             "down_5%"
-        ],
-        "area": [
-            "yes",
-            "no"
         ],
         "cutting": [
             "yes"
