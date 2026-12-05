@@ -1,3 +1,9 @@
 {
-    "provider": "overpass"
+    "provider": "geofabrik_pbf",
+    "region": "sul",
+    "source_url": "https://download.geofabrik.de/south-america/brazil/sul/sul-latest.osm.pbf",
+    "snapshot_timestamp": "2026-12-04T21:21:30Z",
+    "acquired_at": "2026-12-05T16:42:41Z",
+    "sha256": "b004e89bf652f0880d51f7f4b816569a34ce3e267ab4ea9097e35782a9833a09",
+    "cache_hit": false
 }

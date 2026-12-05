@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-03T09:43:59+00:00",
+    "updated": "2026-12-05T16:44:53+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-01T20:58:13Z",
-      "Data Pre-Processing": "2026-12-03T09:38:41Z",
+      "Data Pre-Processing": "2026-12-05T16:30:30Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-03T09:43:59Z",
+      "Statistical Charts": "2026-12-05T16:44:53Z",
       "Wiki check for keys": "2026-11-29T16:58:00Z",
-      "Data Quality Tool": "2026-12-03T09:39:57Z",
+      "Data Quality Tool": "2026-12-05T16:31:53Z",
       "Versioning Data": "2026-11-29T16:55:44Z",
-      "Completeness Analysis": "2026-12-03T09:43:45Z",
+      "Completeness Analysis": "2026-12-05T16:44:38Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "Pipeline Success": "2026-11-30T20:26:47Z"
+      "Pipeline Success": "2026-12-03T09:49:34Z"
     }
   },
   "lineage": {
@@ -103,11 +103,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-03T09:43:59+00:00",
+    "generated_at": "2026-12-05T16:44:53+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "commit_date": "2026-11-28T15:11:44-03:00"
+      "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
+      "commit_date": "2026-12-03T21:33:58-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -118,10 +118,10 @@
     "download_url": "https://kauevestena.github.io/opensidewalkmap_beta/data/tiles/stairways.pmtiles",
     "media_type": "application/vnd.pmtiles",
     "format": "PMTiles",
-    "byte_size": 2062247,
+    "byte_size": 2062422,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "5244c82d52e171ee32fdc25357a6a0f6919823e8108e14891f861a23c0969e75"
+      "value": "29fe4562414a5b251eeecedd7aeae8cf8bbd8ad5e794230b614ba72ce6850890"
     }
   },
   "links": [
