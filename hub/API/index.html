@@ -708,7 +708,7 @@
             <div class="glass-panel info-card">
                 <h2>Serverless API Details</h2>
                 <p>OSWM exposes processed city datasets and their ISO-aligned JSON metadata as static files hosted on GitHub Pages. Every data endpoint links to its metadata record.</p>
-                <p id="data-generated-at">Data generated: <time datetime="2026-12-06T16:41:47Z">2026-12-06 16:41:47 UTC</time></p>
+                <p id="data-generated-at">Data generated: <time datetime="2026-12-06T17:01:15Z">2026-12-06 17:01:15 UTC</time></p>
                 <div class="base-url-box" id="base-url-display"></div>
             </div>
 
@@ -1447,25 +1447,6 @@ print(data)</pre>
   },
   {
     "category": "Data (Parquet & GeoJSON)",
-    "path": "data/hazard_analysis/features_blind.geojson",
-    "format": "GeoJSON",
-    "description": "Asset file: features_blind.geojson",
-    "capabilities": {
-      "action": "preview-json",
-      "action_label": "Preview GeoJSON",
-      "snippets": [
-        "javascript",
-        "python",
-        "gdal",
-        "curl"
-      ],
-      "attribute_filter": "id IS NOT NULL"
-    },
-    "deliverable": "hazard_analysis",
-    "metadata_path": "metadata/hazard_analysis/features_blind.geojson.metadata.json"
-  },
-  {
-    "category": "Data (Parquet & GeoJSON)",
     "path": "data/hazard_analysis/features_blind.parquet",
     "format": "GeoParquet",
     "description": "Asset file: features_blind.parquet",
@@ -1481,25 +1462,6 @@ print(data)</pre>
     },
     "deliverable": "hazard_analysis",
     "metadata_path": "metadata/hazard_analysis/features_blind.parquet.metadata.json"
-  },
-  {
-    "category": "Data (Parquet & GeoJSON)",
-    "path": "data/hazard_analysis/features_elderly.geojson",
-    "format": "GeoJSON",
-    "description": "Asset file: features_elderly.geojson",
-    "capabilities": {
-      "action": "preview-json",
-      "action_label": "Preview GeoJSON",
-      "snippets": [
-        "javascript",
-        "python",
-        "gdal",
-        "curl"
-      ],
-      "attribute_filter": "id IS NOT NULL"
-    },
-    "deliverable": "hazard_analysis",
-    "metadata_path": "metadata/hazard_analysis/features_elderly.geojson.metadata.json"
   },
   {
     "category": "Data (Parquet & GeoJSON)",
@@ -1521,25 +1483,6 @@ print(data)</pre>
   },
   {
     "category": "Data (Parquet & GeoJSON)",
-    "path": "data/hazard_analysis/features_pedestrian.geojson",
-    "format": "GeoJSON",
-    "description": "Asset file: features_pedestrian.geojson",
-    "capabilities": {
-      "action": "preview-json",
-      "action_label": "Preview GeoJSON",
-      "snippets": [
-        "javascript",
-        "python",
-        "gdal",
-        "curl"
-      ],
-      "attribute_filter": "id IS NOT NULL"
-    },
-    "deliverable": "hazard_analysis",
-    "metadata_path": "metadata/hazard_analysis/features_pedestrian.geojson.metadata.json"
-  },
-  {
-    "category": "Data (Parquet & GeoJSON)",
     "path": "data/hazard_analysis/features_pedestrian.parquet",
     "format": "GeoParquet",
     "description": "Asset file: features_pedestrian.parquet",
@@ -1555,25 +1498,6 @@ print(data)</pre>
     },
     "deliverable": "hazard_analysis",
     "metadata_path": "metadata/hazard_analysis/features_pedestrian.parquet.metadata.json"
-  },
-  {
-    "category": "Data (Parquet & GeoJSON)",
-    "path": "data/hazard_analysis/features_wheelchair.geojson",
-    "format": "GeoJSON",
-    "description": "Asset file: features_wheelchair.geojson",
-    "capabilities": {
-      "action": "preview-json",
-      "action_label": "Preview GeoJSON",
-      "snippets": [
-        "javascript",
-        "python",
-        "gdal",
-        "curl"
-      ],
-      "attribute_filter": "id IS NOT NULL"
-    },
-    "deliverable": "hazard_analysis",
-    "metadata_path": "metadata/hazard_analysis/features_wheelchair.geojson.metadata.json"
   },
   {
     "category": "Data (Parquet & GeoJSON)",
@@ -2208,43 +2132,9 @@ print(data)</pre>
   },
   {
     "category": "Hazard Analysis Metadata",
-    "path": "metadata/hazard_analysis/features_blind.geojson.metadata.json",
-    "format": "JSON",
-    "description": "Profile-specific hazard evidence, rules, tiles, and terrain-context products. This record describes the GeoJSON distribution at data/hazard_analysis/features_blind.geojson.",
-    "capabilities": {
-      "action": "preview-json",
-      "action_label": "Preview JSON",
-      "snippets": [
-        "javascript",
-        "python",
-        "curl"
-      ]
-    },
-    "deliverable": "metadata",
-    "metadata_path": null
-  },
-  {
-    "category": "Hazard Analysis Metadata",
     "path": "metadata/hazard_analysis/features_blind.parquet.metadata.json",
     "format": "JSON",
     "description": "Profile-specific hazard evidence, rules, tiles, and terrain-context products. This record describes the GeoParquet distribution at data/hazard_analysis/features_blind.parquet.",
-    "capabilities": {
-      "action": "preview-json",
-      "action_label": "Preview JSON",
-      "snippets": [
-        "javascript",
-        "python",
-        "curl"
-      ]
-    },
-    "deliverable": "metadata",
-    "metadata_path": null
-  },
-  {
-    "category": "Hazard Analysis Metadata",
-    "path": "metadata/hazard_analysis/features_elderly.geojson.metadata.json",
-    "format": "JSON",
-    "description": "Profile-specific hazard evidence, rules, tiles, and terrain-context products. This record describes the GeoJSON distribution at data/hazard_analysis/features_elderly.geojson.",
     "capabilities": {
       "action": "preview-json",
       "action_label": "Preview JSON",
@@ -2276,43 +2166,9 @@ print(data)</pre>
   },
   {
     "category": "Hazard Analysis Metadata",
-    "path": "metadata/hazard_analysis/features_pedestrian.geojson.metadata.json",
-    "format": "JSON",
-    "description": "Profile-specific hazard evidence, rules, tiles, and terrain-context products. This record describes the GeoJSON distribution at data/hazard_analysis/features_pedestrian.geojson.",
-    "capabilities": {
-      "action": "preview-json",
-      "action_label": "Preview JSON",
-      "snippets": [
-        "javascript",
-        "python",
-        "curl"
-      ]
-    },
-    "deliverable": "metadata",
-    "metadata_path": null
-  },
-  {
-    "category": "Hazard Analysis Metadata",
     "path": "metadata/hazard_analysis/features_pedestrian.parquet.metadata.json",
     "format": "JSON",
     "description": "Profile-specific hazard evidence, rules, tiles, and terrain-context products. This record describes the GeoParquet distribution at data/hazard_analysis/features_pedestrian.parquet.",
-    "capabilities": {
-      "action": "preview-json",
-      "action_label": "Preview JSON",
-      "snippets": [
-        "javascript",
-        "python",
-        "curl"
-      ]
-    },
-    "deliverable": "metadata",
-    "metadata_path": null
-  },
-  {
-    "category": "Hazard Analysis Metadata",
-    "path": "metadata/hazard_analysis/features_wheelchair.geojson.metadata.json",
-    "format": "JSON",
-    "description": "Profile-specific hazard evidence, rules, tiles, and terrain-context products. This record describes the GeoJSON distribution at data/hazard_analysis/features_wheelchair.geojson.",
     "capabilities": {
       "action": "preview-json",
       "action_label": "Preview JSON",
