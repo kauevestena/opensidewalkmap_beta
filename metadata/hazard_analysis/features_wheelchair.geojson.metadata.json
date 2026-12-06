@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-05T16:44:53+00:00",
+    "updated": "2026-12-06T16:47:03+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-01T20:58:13Z",
-      "Data Pre-Processing": "2026-12-05T16:30:30Z",
+      "Data Fetching": "2026-12-05T21:22:02Z",
+      "Data Pre-Processing": "2026-12-06T16:41:47Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-05T16:44:53Z",
+      "Statistical Charts": "2026-12-06T16:47:03Z",
       "Wiki check for keys": "2026-11-29T16:58:00Z",
-      "Data Quality Tool": "2026-12-05T16:31:53Z",
+      "Data Quality Tool": "2026-12-06T16:42:54Z",
       "Versioning Data": "2026-11-29T16:55:44Z",
-      "Completeness Analysis": "2026-12-05T16:44:38Z",
+      "Completeness Analysis": "2026-12-06T16:46:48Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
-      "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "Pipeline Success": "2026-12-03T09:49:34Z"
+      "OSWM Codebase Revision": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
+      "Pipeline Success": "2026-12-05T16:50:56Z"
     }
   },
   "lineage": {
@@ -105,7 +105,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-05T16:44:53+00:00",
+    "generated_at": "2026-12-06T16:47:03+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
@@ -120,10 +120,10 @@
     "download_url": "https://kauevestena.github.io/opensidewalkmap_beta/data/hazard_analysis/features_wheelchair.geojson",
     "media_type": "application/geo+json",
     "format": "GeoJSON",
-    "byte_size": 16751700,
+    "byte_size": 16784536,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "e1f9e59cb4693f8872112aafa691a198f31da657f1aed0cbdde30db672082298"
+      "value": "12a18009a551e0632d30ec8ae221f0e45ead1b3b8f92514784a1cf43542a2157"
     }
   },
   "links": [
