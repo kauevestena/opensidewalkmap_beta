@@ -70,16 +70,16 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-06T17:03:55+00:00",
+    "updated": "2026-12-07T21:20:08+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-05T21:22:02Z",
-      "Data Pre-Processing": "2026-12-06T17:01:15Z",
+      "Data Fetching": "2026-12-06T21:21:20Z",
+      "Data Pre-Processing": "2026-12-07T21:08:29Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-06T17:01:25Z",
+      "Statistical Charts": "2026-12-07T21:20:08Z",
       "Wiki check for keys": "2026-12-06T17:03:55Z",
-      "Data Quality Tool": "2026-12-06T17:01:19Z",
+      "Data Quality Tool": "2026-12-07T21:09:50Z",
       "Versioning Data": "2026-12-06T17:01:12Z",
-      "Completeness Analysis": "2026-12-06T16:46:48Z",
+      "Completeness Analysis": "2026-12-07T21:19:53Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
       "Pipeline Success": "2026-12-06T16:52:20Z"
@@ -105,7 +105,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-06T17:03:55+00:00",
+    "generated_at": "2026-12-07T21:20:08+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
@@ -121,10 +121,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/data_quality/crossings_lacking_kerbs/crossings_lacking_kerbs.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 91151,
+      "byte_size": 91112,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "876d5c7bbc82d929a795c8fb64a203464436a382dd13418ef4e650403942b994"
+        "value": "9c478684b7a7db198019eeccabb74b07556ce8abccccd282cb52aac41bc1a719"
       }
     }
   ],

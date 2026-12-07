@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Curitiba",
-    "generated_at": "2026-12-06T16:42:46.121864+00:00",
+    "generated_at": "2026-12-07T21:09:38.749686+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -772,34 +772,34 @@
         "age": {
             "kind": "numeric",
             "total": 20071,
-            "known": 20008,
-            "unknown": 63,
-            "unknownPercent": 0.31,
+            "known": 20071,
+            "unknown": 0,
+            "unknownPercent": 0.0,
             "invalid": 0,
-            "min": 0.021903,
-            "max": 22.324435,
-            "mean": 3.727197,
-            "median": 3.989049,
+            "min": 0.010951,
+            "max": 22.327173,
+            "mean": 3.716149,
+            "median": 3.991786,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 3029,
+                    "count": 3100,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 12782,
+                    "count": 12779,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 2860,
+                    "count": 2855,
                     "color": "#21918c"
                 },
                 {
@@ -852,41 +852,41 @@
         "n_revs": {
             "kind": "numeric",
             "total": 20071,
-            "known": 20006,
-            "unknown": 63,
-            "unknownPercent": 0.31,
+            "known": 20069,
+            "unknown": 0,
+            "unknownPercent": 0.0,
             "invalid": 2,
             "min": 1.0,
             "max": 67.0,
-            "mean": 2.107568,
+            "mean": 2.107828,
             "median": 1.0,
             "bins": [
                 {
                     "label": "0–<5",
                     "lower": 0.0,
                     "upper": 5.0,
-                    "count": 18265,
+                    "count": 18319,
                     "color": "#1d1147"
                 },
                 {
                     "label": "5–<10",
                     "lower": 5.0,
                     "upper": 10.0,
-                    "count": 1462,
+                    "count": 1468,
                     "color": "#51127c"
                 },
                 {
                     "label": "10–<15",
                     "lower": 10.0,
                     "upper": 15.0,
-                    "count": 210,
+                    "count": 212,
                     "color": "#832681"
                 },
                 {
                     "label": "15–<20",
                     "lower": 15.0,
                     "upper": 20.0,
-                    "count": 37,
+                    "count": 38,
                     "color": "#b73779"
                 },
                 {
