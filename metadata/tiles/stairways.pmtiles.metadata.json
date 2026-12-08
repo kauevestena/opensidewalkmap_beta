@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-07T21:20:08+00:00",
+    "updated": "2026-12-08T20:08:44+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-06T21:21:20Z",
-      "Data Pre-Processing": "2026-12-07T21:08:29Z",
+      "Data Fetching": "2026-12-07T21:21:35Z",
+      "Data Pre-Processing": "2026-12-08T20:03:08Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-07T21:20:08Z",
+      "Statistical Charts": "2026-12-08T20:08:44Z",
       "Wiki check for keys": "2026-12-06T17:03:55Z",
-      "Data Quality Tool": "2026-12-07T21:09:50Z",
+      "Data Quality Tool": "2026-12-08T20:04:24Z",
       "Versioning Data": "2026-12-06T17:01:12Z",
-      "Completeness Analysis": "2026-12-07T21:19:53Z",
+      "Completeness Analysis": "2026-12-08T20:08:29Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
-      "Pipeline Success": "2026-12-06T16:52:20Z"
+      "Pipeline Success": "2026-12-07T21:26:17Z"
     }
   },
   "lineage": {
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-07T21:20:08+00:00",
+    "generated_at": "2026-12-08T20:08:44+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
@@ -118,10 +118,10 @@
     "download_url": "https://kauevestena.github.io/opensidewalkmap_beta/data/tiles/stairways.pmtiles",
     "media_type": "application/vnd.pmtiles",
     "format": "PMTiles",
-    "byte_size": 2062321,
+    "byte_size": 2062192,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "9fe5e122bb574c8af27b4e3ea7e0ce290106c27fc5e65ddf6e27b7698080e7cd"
+      "value": "b43d729340628d44f552d1e68aab59ea9389def636987a7ab13c85338c77c929"
     }
   },
   "links": [
