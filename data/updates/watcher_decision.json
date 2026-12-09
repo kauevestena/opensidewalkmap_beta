@@ -1,12 +1,11 @@
 {
     "schema_version": 1,
-    "checked_at": "2026-12-08T20:14:27Z",
-    "needs_update": false,
+    "checked_at": "2026-12-09T22:37:59Z",
+    "needs_update": true,
     "layers": {
-        "sidewalks": false,
-        "crossings": false,
-        "kerbs": false,
-        "other_footways": false
-    },
-    "source": "successful_pipeline_refresh"
+        "sidewalks": null,
+        "crossings": null,
+        "kerbs": null,
+        "other_footways": null
+    }
 }
