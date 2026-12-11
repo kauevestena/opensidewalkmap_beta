@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-09T22:42:08+00:00",
+    "updated": "2026-12-11T00:39:46+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-07T21:21:35Z",
-      "Data Pre-Processing": "2026-12-09T22:38:03Z",
+      "Data Fetching": "2026-12-10T21:21:06Z",
+      "Data Pre-Processing": "2026-12-11T00:34:51Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-09T22:42:08Z",
+      "Statistical Charts": "2026-12-11T00:39:46Z",
       "Wiki check for keys": "2026-12-06T17:03:55Z",
-      "Data Quality Tool": "2026-12-09T22:39:08Z",
+      "Data Quality Tool": "2026-12-11T00:36:13Z",
       "Versioning Data": "2026-12-06T17:01:12Z",
-      "Completeness Analysis": "2026-12-09T22:41:57Z",
+      "Completeness Analysis": "2026-12-11T00:39:31Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
-      "OSWM Codebase Revision": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
-      "Pipeline Success": "2026-12-08T20:14:27Z"
+      "OSWM Codebase Revision": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
+      "Pipeline Success": "2026-12-09T22:46:49Z"
     }
   },
   "lineage": {
@@ -104,7 +104,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-09T22:42:08+00:00",
+    "generated_at": "2026-12-11T00:39:46+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
@@ -119,10 +119,10 @@
     "download_url": "https://kauevestena.github.io/opensidewalkmap_beta/data/processed/other_footways/potential_footways.parquet",
     "media_type": "application/vnd.apache.parquet",
     "format": "GeoParquet",
-    "byte_size": 165997,
+    "byte_size": 165999,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "c0b84416dd36bf1fd74bef940d9cb02602267c62f15958819f70e55b2568d734"
+      "value": "fc2f06781ba2c2edfd1dcd7b4571ec68328ab827c8de08b1df1ba9f2a24e55ad"
     }
   },
   "links": [

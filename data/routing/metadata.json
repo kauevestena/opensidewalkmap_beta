@@ -1,6 +1,6 @@
 {
   "analytical_network": {
-    "byte_size": 1744587,
+    "byte_size": 1744220,
     "feature_count": 17230,
     "filename": "network.parquet",
     "format": "GeoParquet"
@@ -28,19 +28,19 @@
     ],
     "schema_version": 2,
     "segment_count": 60781,
-    "sha256": "9c1a1da1ca9d6672dfb6270736f2b217f35eb1b1d09dad9b7e1304687f7da9ac",
+    "sha256": "8e694db9858cc7409e31bb9142aa9fb24fa6970c6e22ab0cfb29ef3d9797cf2c",
     "spatial_index": "uniform_grid",
     "topology_tolerance": 1e-05
   },
   "edge_kind_counts": {
     "crossing": 2093,
-    "footway": 6520,
-    "sidewalk": 8247,
+    "footway": 6521,
+    "sidewalk": 8246,
     "stairs": 370
   },
   "elevation_provider_fingerprint": "a4a4bc7ab35d623e",
   "feature_count": 17230,
-  "generated_at": "2026-12-09T22:42:55.665197+00:00",
+  "generated_at": "2026-12-11T00:40:54.694454+00:00",
   "profile_audit": {
     "blind": {
       "grade_bands": {
