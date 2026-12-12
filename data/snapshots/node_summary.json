@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Curitiba",
-    "generated_at": "2026-12-11T00:36:01.458840+00:00",
+    "generated_at": "2026-12-12T00:51:14.048074+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -776,10 +776,10 @@
             "unknown": 1,
             "unknownPercent": 0.0,
             "invalid": 0,
-            "min": 0.021903,
-            "max": 22.338125,
-            "mean": 3.727257,
-            "median": 4.002738,
+            "min": 0.024641,
+            "max": 22.340862,
+            "mean": 3.729995,
+            "median": 4.005476,
             "bins": [
                 {
                     "label": "0–<2",
@@ -806,14 +806,14 @@
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 564,
+                    "count": 562,
                     "color": "#31688e"
                 },
                 {
                     "label": "8–<10",
                     "lower": 8.0,
                     "upper": 10.0,
-                    "count": 446,
+                    "count": 448,
                     "color": "#443983"
                 },
                 {
