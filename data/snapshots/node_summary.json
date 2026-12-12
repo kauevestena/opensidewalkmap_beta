@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Curitiba",
-    "generated_at": "2026-12-12T00:51:14.048074+00:00",
+    "generated_at": "2026-12-12T23:28:01.943805+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",

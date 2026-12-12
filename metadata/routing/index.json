@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-12T00:55:01+00:00",
+    "updated": "2026-12-12T23:31:14+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-11T21:21:20Z",
-      "Data Pre-Processing": "2026-12-12T00:50:08Z",
+      "Data Pre-Processing": "2026-12-12T23:27:16Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-12T00:55:01Z",
+      "Statistical Charts": "2026-12-12T23:31:14Z",
       "Wiki check for keys": "2026-12-06T17:03:55Z",
-      "Data Quality Tool": "2026-12-12T00:51:23Z",
+      "Data Quality Tool": "2026-12-12T23:28:08Z",
       "Versioning Data": "2026-12-06T17:01:12Z",
-      "Completeness Analysis": "2026-12-12T00:54:25Z",
+      "Completeness Analysis": "2026-12-12T23:31:02Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
-      "Pipeline Success": "2026-12-11T00:46:05Z"
+      "Pipeline Success": "2026-12-12T00:59:55Z"
     }
   },
   "lineage": {
@@ -105,7 +105,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-12T00:55:01+00:00",
+    "generated_at": "2026-12-12T23:31:14+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
@@ -124,7 +124,7 @@
       "byte_size": 3020,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "6d31e4f3ae80ab70f4a0e2e396af4c6748a14c534b9337eeef8a83de9508cd06"
+        "value": "fb7af410ec00227ef528800350940dc091c3ea57d8379e51490206a062a5b9cc"
       }
     },
     {
@@ -157,10 +157,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/routing/network.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 7677095,
+      "byte_size": 7677096,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "99dac7eb46e5246652b3cfba242cf059c6cb42ca147bc1a44ebd6af91f82efe0"
+        "value": "7489143bc2378f1d291130483ab60ba7189eade2fe41a033844010d6ef539358"
       }
     },
     {
@@ -196,7 +196,7 @@
       "byte_size": 218,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "3b96173d2bfe922cc16fb2fb5a6e03773bf7fd231b2afd502706e09ab2c64c5f"
+        "value": "be81468b55e2623b3da3d03a67c7d755afb75f86837e086c33bdcf2dafeaccce"
       }
     }
   ],
