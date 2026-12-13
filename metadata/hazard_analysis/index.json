@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-12T23:31:14+00:00",
+    "updated": "2026-12-13T23:46:46+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-11T21:21:20Z",
-      "Data Pre-Processing": "2026-12-12T23:27:16Z",
+      "Data Pre-Processing": "2026-12-13T23:44:24Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-12T23:31:14Z",
-      "Wiki check for keys": "2026-12-06T17:03:55Z",
-      "Data Quality Tool": "2026-12-12T23:28:08Z",
-      "Versioning Data": "2026-12-06T17:01:12Z",
+      "Statistical Charts": "2026-12-13T23:44:33Z",
+      "Wiki check for keys": "2026-12-13T23:46:46Z",
+      "Data Quality Tool": "2026-12-13T23:44:28Z",
+      "Versioning Data": "2026-12-13T23:44:21Z",
       "Completeness Analysis": "2026-12-12T23:31:02Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
-      "Pipeline Success": "2026-12-12T00:59:55Z"
+      "Pipeline Success": "2026-12-12T23:35:31Z"
     }
   },
   "lineage": {
@@ -105,28 +105,16 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-12T23:31:14+00:00",
+    "generated_at": "2026-12-13T23:46:46+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
-      "commit_date": "2026-12-09T19:30:24-03:00"
+      "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
+      "commit_date": "2026-12-13T12:31:45-03:00"
     },
     "source_root": "data",
     "deterministic": true
   },
   "assets": [
-    {
-      "title": "Features Blind",
-      "resource": "https://kauevestena.github.io/opensidewalkmap_beta/data/hazard_analysis/features_blind.geojson",
-      "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/hazard_analysis/features_blind.geojson.metadata.json",
-      "media_type": "application/geo+json",
-      "format": "GeoJSON",
-      "byte_size": 16714843,
-      "checksum": {
-        "algorithm": "SHA-256",
-        "value": "de0098b634d48b927b299d04f556e9ad05c879b15272aae46cae14b92ddaa112"
-      }
-    },
     {
       "title": "Features Blind",
       "resource": "https://kauevestena.github.io/opensidewalkmap_beta/data/hazard_analysis/features_blind.parquet",
@@ -137,18 +125,6 @@
       "checksum": {
         "algorithm": "SHA-256",
         "value": "71e776ffe6e89a85dc9596a8b47a476a86dea2f1c0dab8ac8584e5ab97affcde"
-      }
-    },
-    {
-      "title": "Features Elderly",
-      "resource": "https://kauevestena.github.io/opensidewalkmap_beta/data/hazard_analysis/features_elderly.geojson",
-      "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/hazard_analysis/features_elderly.geojson.metadata.json",
-      "media_type": "application/geo+json",
-      "format": "GeoJSON",
-      "byte_size": 16773508,
-      "checksum": {
-        "algorithm": "SHA-256",
-        "value": "4f9cf4ba30498e80368f992de49a34843786c81ec58070fcac733dbbf517310a"
       }
     },
     {
@@ -165,18 +141,6 @@
     },
     {
       "title": "Features Pedestrian",
-      "resource": "https://kauevestena.github.io/opensidewalkmap_beta/data/hazard_analysis/features_pedestrian.geojson",
-      "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/hazard_analysis/features_pedestrian.geojson.metadata.json",
-      "media_type": "application/geo+json",
-      "format": "GeoJSON",
-      "byte_size": 16748752,
-      "checksum": {
-        "algorithm": "SHA-256",
-        "value": "8b307678107bb58f8a53bed62a0a3b4d2ed15b1a8deb59a8f6aa9e81c40a90f5"
-      }
-    },
-    {
-      "title": "Features Pedestrian",
       "resource": "https://kauevestena.github.io/opensidewalkmap_beta/data/hazard_analysis/features_pedestrian.parquet",
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/hazard_analysis/features_pedestrian.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
@@ -185,18 +149,6 @@
       "checksum": {
         "algorithm": "SHA-256",
         "value": "b7005e9abe0cac150f9b4b8f4c2f94475edad86ff903168c7c474a08481ca0ae"
-      }
-    },
-    {
-      "title": "Features Wheelchair",
-      "resource": "https://kauevestena.github.io/opensidewalkmap_beta/data/hazard_analysis/features_wheelchair.geojson",
-      "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/hazard_analysis/features_wheelchair.geojson.metadata.json",
-      "media_type": "application/geo+json",
-      "format": "GeoJSON",
-      "byte_size": 16784540,
-      "checksum": {
-        "algorithm": "SHA-256",
-        "value": "51a9651ea72f64407642f8810103a85ef8428aa98cda900206ee851711219b4c"
       }
     },
     {
