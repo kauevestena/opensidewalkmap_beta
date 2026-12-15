@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Curitiba",
-    "generated_at": "2026-12-12T23:28:01.943805+00:00",
+    "generated_at": "2026-12-15T03:56:01.910545+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -772,55 +772,55 @@
         "age": {
             "kind": "numeric",
             "total": 20071,
-            "known": 20070,
-            "unknown": 1,
+            "known": 20071,
+            "unknown": 0,
             "unknownPercent": 0.0,
             "invalid": 0,
-            "min": 0.024641,
-            "max": 22.340862,
-            "mean": 3.729995,
-            "median": 4.005476,
+            "min": 0.005476,
+            "max": 22.349076,
+            "mean": 3.736772,
+            "median": 4.013689,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 3098,
+                    "count": 3102,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 5413,
+                    "count": 5409,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 10222,
+                    "count": 10226,
                     "color": "#21918c"
                 },
                 {
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 562,
+                    "count": 547,
                     "color": "#31688e"
                 },
                 {
                     "label": "8–<10",
                     "lower": 8.0,
                     "upper": 10.0,
-                    "count": 448,
+                    "count": 459,
                     "color": "#443983"
                 },
                 {
                     "label": "10+",
                     "lower": 10.0,
                     "upper": null,
-                    "count": 327,
+                    "count": 328,
                     "color": "#440154"
                 }
             ],
@@ -852,27 +852,27 @@
         "n_revs": {
             "kind": "numeric",
             "total": 20071,
-            "known": 20068,
-            "unknown": 1,
+            "known": 20069,
+            "unknown": 0,
             "unknownPercent": 0.0,
             "invalid": 2,
             "min": 1.0,
             "max": 67.0,
-            "mean": 2.107883,
+            "mean": 2.108476,
             "median": 1.0,
             "bins": [
                 {
                     "label": "0–<5",
                     "lower": 0.0,
                     "upper": 5.0,
-                    "count": 18318,
+                    "count": 18317,
                     "color": "#1d1147"
                 },
                 {
                     "label": "5–<10",
                     "lower": 5.0,
                     "upper": 10.0,
-                    "count": 1468,
+                    "count": 1470,
                     "color": "#51127c"
                 },
                 {
@@ -893,14 +893,14 @@
                     "label": "20–<25",
                     "lower": 20.0,
                     "upper": 25.0,
-                    "count": 16,
+                    "count": 15,
                     "color": "#e75263"
                 },
                 {
                     "label": "25–<30",
                     "lower": 25.0,
                     "upper": 30.0,
-                    "count": 6,
+                    "count": 7,
                     "color": "#fc8961"
                 },
                 {

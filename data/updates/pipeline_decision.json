@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-12T23:17:52Z",
-  "mode": "generate",
-  "reason": "osm_changes_or_inconclusive_check",
+  "checked_at": "2026-12-15T03:54:51Z",
+  "mode": "rebuild",
+  "reason": "codebase_revision_changed",
   "watcher_status": 1,
   "force": false,
-  "current_codebase_revision": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
+  "current_codebase_revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
   "recorded_codebase_revision": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
   "missing_raw": [],
   "missing_required": []
