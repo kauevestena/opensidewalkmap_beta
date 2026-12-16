@@ -34,7 +34,7 @@
   ],
   "spatial": null,
   "temporal": {
-    "updated": "2026-12-16T15:54:38+00:00",
+    "updated": "2026-12-16T15:58:57+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-15T21:21:14Z",
       "Data Pre-Processing": "2026-12-16T15:52:38Z",
@@ -45,8 +45,8 @@
       "Versioning Data": "2026-12-13T23:44:21Z",
       "Completeness Analysis": "2026-12-16T15:54:14Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
-      "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
-      "Pipeline Success": "2026-12-16T03:27:39Z"
+      "OSWM Codebase Revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
+      "Pipeline Success": "2026-12-16T15:58:57Z"
     }
   },
   "lineage": {
@@ -69,7 +69,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-16T15:54:38+00:00",
+    "generated_at": "2026-12-16T15:58:57+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
@@ -84,10 +84,10 @@
     "download_url": "https://kauevestena.github.io/opensidewalkmap_beta/data/updates/registry.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 576,
+    "byte_size": 577,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "bc0acb2c2640b76559d4e16b557cb725a2b3a4a44dd56993d380e80e36fb027a"
+      "value": "5dd54e57e00676d79fc9d7dc8792635d61e4b13e9b17ba5d583344a17549e459"
     }
   },
   "links": [

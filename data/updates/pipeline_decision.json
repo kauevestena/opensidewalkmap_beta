@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T15:52:23Z",
-  "mode": "generate",
-  "reason": "unpublished_replication_checkpoint",
+  "checked_at": "2026-12-16T18:10:36Z",
+  "mode": "skip",
+  "reason": "no_osm_changes",
   "watcher_status": 0,
-  "force": true,
+  "force": false,
   "current_codebase_revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
-  "recorded_codebase_revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
+  "recorded_codebase_revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
   "missing_raw": [],
   "missing_required": []
 }
