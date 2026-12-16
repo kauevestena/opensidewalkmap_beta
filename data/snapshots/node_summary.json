@@ -1,43 +1,43 @@
 {
     "schema_version": 1,
     "node_name": "Curitiba",
-    "generated_at": "2026-12-15T03:56:01.910545+00:00",
+    "generated_at": "2026-12-16T03:19:26.480802+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
-            "total": 20071,
-            "known": 20071,
+            "total": 20070,
+            "known": 20070,
             "unknown": 0,
             "unknownPercent": 0.0,
             "knownCategoryCount": 8,
             "categories": [
                 {
                     "value": "sidewalks",
-                    "count": 8246,
-                    "percent": 41.08,
+                    "count": 8256,
+                    "percent": 41.14,
                     "color": "steelblue"
                 },
                 {
                     "value": "main_footways",
-                    "count": 5503,
-                    "percent": 27.42,
+                    "count": 5492,
+                    "percent": 27.36,
                     "color": "#299077"
                 },
                 {
                     "value": "kerbs",
-                    "count": 2848,
-                    "percent": 14.19,
+                    "count": 2849,
+                    "percent": 14.2,
                     "color": "steelblue"
                 },
                 {
                     "value": "crossings",
-                    "count": 2093,
-                    "percent": 10.43,
+                    "count": 2098,
+                    "percent": 10.45,
                     "color": "steelblue"
                 },
                 {
                     "value": "potential_footways",
-                    "count": 743,
+                    "count": 742,
                     "percent": 3.7,
                     "color": "#9569a4"
                 },
@@ -49,8 +49,8 @@
                 },
                 {
                     "value": "informal_footways",
-                    "count": 215,
-                    "percent": 1.07,
+                    "count": 210,
+                    "percent": 1.05,
                     "color": "#b0645a"
                 },
                 {
@@ -62,23 +62,23 @@
             ],
             "dominant": {
                 "value": "sidewalks",
-                "count": 8246,
-                "percent": 41.08,
+                "count": 8256,
+                "percent": 41.14,
                 "color": "steelblue"
             },
-            "shannonEntropy": 1.492976,
-            "effectiveDiversity": 4.45032,
-            "lengthFeatureCount": 17170,
-            "totalLengthKm": 942.992927,
+            "shannonEntropy": 1.492146,
+            "effectiveDiversity": 4.44663,
+            "lengthFeatureCount": 17168,
+            "totalLengthKm": 941.703338,
             "unknownLengthKm": 0.0,
             "lengthKmByCategory": {
-                "sidewalks": 323.534904,
-                "main_footways": 450.961171,
+                "sidewalks": 323.75814,
+                "main_footways": 450.081221,
                 "kerbs": 0.0,
-                "crossings": 24.599178,
-                "potential_footways": 96.581985,
-                "stairways": 5.192997,
-                "informal_footways": 42.122691,
+                "crossings": 24.726959,
+                "potential_footways": 96.568028,
+                "stairways": 5.194002,
+                "informal_footways": 41.374988,
                 "pedestrian_areas": 0.0
             },
             "id": "footway_categories",
@@ -113,34 +113,34 @@
             "panels": [
                 {
                     "kind": "categorical",
-                    "total": 2093,
-                    "known": 1052,
-                    "unknown": 1041,
-                    "unknownPercent": 49.74,
+                    "total": 2098,
+                    "known": 1054,
+                    "unknown": 1044,
+                    "unknownPercent": 49.76,
                     "knownCategoryCount": 6,
                     "categories": [
                         {
                             "value": "unmarked",
                             "count": 712,
-                            "percent": 67.68,
+                            "percent": 67.55,
                             "color": "#ffff99"
                         },
                         {
                             "value": "marked",
                             "count": 125,
-                            "percent": 11.88,
+                            "percent": 11.86,
                             "color": "#a6cee3"
                         },
                         {
                             "value": "uncontrolled",
-                            "count": 103,
-                            "percent": 9.79,
+                            "count": 105,
+                            "percent": 9.96,
                             "color": "#a6cee3"
                         },
                         {
                             "value": "traffic_signals",
                             "count": 93,
-                            "percent": 8.84,
+                            "percent": 8.82,
                             "color": "#1f78b4"
                         },
                         {
@@ -152,25 +152,25 @@
                         {
                             "value": "no",
                             "count": 3,
-                            "percent": 0.29,
+                            "percent": 0.28,
                             "color": "#e31a1c"
                         }
                     ],
                     "dominant": {
                         "value": "unmarked",
                         "count": 712,
-                        "percent": 67.68,
+                        "percent": 67.55,
                         "color": "#ffff99"
                     },
-                    "shannonEntropy": 1.039649,
-                    "effectiveDiversity": 2.828225,
-                    "lengthFeatureCount": 2093,
-                    "totalLengthKm": 24.599178,
-                    "unknownLengthKm": 11.929468,
+                    "shannonEntropy": 1.042069,
+                    "effectiveDiversity": 2.835077,
+                    "lengthFeatureCount": 2098,
+                    "totalLengthKm": 24.726959,
+                    "unknownLengthKm": 12.035821,
                     "lengthKmByCategory": {
                         "unmarked": 8.119311,
                         "marked": 1.725046,
-                        "uncontrolled": 1.268345,
+                        "uncontrolled": 1.289773,
                         "traffic_signals": 1.351458,
                         "zebra": 0.16447,
                         "no": 0.04108
@@ -188,34 +188,34 @@
                 },
                 {
                     "kind": "categorical",
-                    "total": 2848,
-                    "known": 1085,
+                    "total": 2849,
+                    "known": 1086,
                     "unknown": 1763,
-                    "unknownPercent": 61.9,
+                    "unknownPercent": 61.88,
                     "knownCategoryCount": 9,
                     "categories": [
                         {
                             "value": "lowered",
-                            "count": 527,
-                            "percent": 48.57,
+                            "count": 528,
+                            "percent": 48.62,
                             "color": "#ffffff"
                         },
                         {
                             "value": "raised",
                             "count": 341,
-                            "percent": 31.43,
+                            "percent": 31.4,
                             "color": "#000000"
                         },
                         {
                             "value": "flush",
                             "count": 121,
-                            "percent": 11.15,
+                            "percent": 11.14,
                             "color": "#ffffff"
                         },
                         {
                             "value": "no",
                             "count": 73,
-                            "percent": 6.73,
+                            "percent": 6.72,
                             "color": "#bebebe"
                         },
                         {
@@ -251,12 +251,12 @@
                     ],
                     "dominant": {
                         "value": "lowered",
-                        "count": 527,
-                        "percent": 48.57,
+                        "count": 528,
+                        "percent": 48.62,
                         "color": "#ffffff"
                     },
-                    "shannonEntropy": 1.248167,
-                    "effectiveDiversity": 3.48395,
+                    "shannonEntropy": 1.247682,
+                    "effectiveDiversity": 3.482261,
                     "id": "kerbs",
                     "label": "Kerbs",
                     "status": "ok",
@@ -272,10 +272,10 @@
         },
         "surface": {
             "kind": "categorical",
-            "total": 8246,
+            "total": 8256,
             "known": 2386,
-            "unknown": 5860,
-            "unknownPercent": 71.06,
+            "unknown": 5870,
+            "unknownPercent": 71.1,
             "knownCategoryCount": 27,
             "categories": [
                 {
@@ -449,9 +449,9 @@
             },
             "shannonEntropy": 1.938777,
             "effectiveDiversity": 6.950245,
-            "lengthFeatureCount": 8246,
-            "totalLengthKm": 323.534904,
-            "unknownLengthKm": 218.105814,
+            "lengthFeatureCount": 8256,
+            "totalLengthKm": 323.75814,
+            "unknownLengthKm": 218.32905,
             "lengthKmByCategory": {
                 "paving_stones": 23.868665,
                 "sett": 18.051832,
@@ -494,10 +494,10 @@
         },
         "smoothness": {
             "kind": "categorical",
-            "total": 8246,
+            "total": 8256,
             "known": 1313,
-            "unknown": 6933,
-            "unknownPercent": 84.08,
+            "unknown": 6943,
+            "unknownPercent": 84.1,
             "knownCategoryCount": 8,
             "categories": [
                 {
@@ -557,9 +557,9 @@
             },
             "shannonEntropy": 1.378892,
             "effectiveDiversity": 3.970498,
-            "lengthFeatureCount": 8246,
-            "totalLengthKm": 323.534904,
-            "unknownLengthKm": 281.773557,
+            "lengthFeatureCount": 8256,
+            "totalLengthKm": 323.75814,
+            "unknownLengthKm": 281.996793,
             "lengthKmByCategory": {
                 "good": 19.04567,
                 "intermediate": 11.83753,
@@ -583,10 +583,10 @@
         },
         "tactile_paving": {
             "kind": "categorical",
-            "total": 8246,
+            "total": 8256,
             "known": 1016,
-            "unknown": 7230,
-            "unknownPercent": 87.68,
+            "unknown": 7240,
+            "unknownPercent": 87.69,
             "knownCategoryCount": 2,
             "categories": [
                 {
@@ -610,9 +610,9 @@
             },
             "shannonEntropy": 0.055277,
             "effectiveDiversity": 1.056833,
-            "lengthFeatureCount": 8246,
-            "totalLengthKm": 323.534904,
-            "unknownLengthKm": 290.764787,
+            "lengthFeatureCount": 8256,
+            "totalLengthKm": 323.75814,
+            "unknownLengthKm": 290.988023,
             "lengthKmByCategory": {
                 "no": 32.449525,
                 "yes": 0.320593
@@ -630,10 +630,10 @@
         },
         "lit": {
             "kind": "categorical",
-            "total": 8246,
+            "total": 8256,
             "known": 485,
-            "unknown": 7761,
-            "unknownPercent": 94.12,
+            "unknown": 7771,
+            "unknownPercent": 94.13,
             "knownCategoryCount": 2,
             "categories": [
                 {
@@ -657,9 +657,9 @@
             },
             "shannonEntropy": 0.237613,
             "effectiveDiversity": 1.268219,
-            "lengthFeatureCount": 8246,
-            "totalLengthKm": 323.534904,
-            "unknownLengthKm": 296.343041,
+            "lengthFeatureCount": 8256,
+            "totalLengthKm": 323.75814,
+            "unknownLengthKm": 296.566277,
             "lengthKmByCategory": {
                 "yes": 26.196486,
                 "no": 0.995377
@@ -677,9 +677,9 @@
         },
         "traffic_calming": {
             "kind": "categorical",
-            "total": 2093,
+            "total": 2098,
             "known": 14,
-            "unknown": 2079,
+            "unknown": 2084,
             "unknownPercent": 99.33,
             "knownCategoryCount": 1,
             "categories": [
@@ -698,9 +698,9 @@
             },
             "shannonEntropy": -0.0,
             "effectiveDiversity": 1.0,
-            "lengthFeatureCount": 2093,
-            "totalLengthKm": 24.599178,
-            "unknownLengthKm": 24.444907,
+            "lengthFeatureCount": 2098,
+            "totalLengthKm": 24.726959,
+            "unknownLengthKm": 24.572688,
             "lengthKmByCategory": {
                 "table": 0.154271
             },
@@ -717,44 +717,44 @@
         },
         "wheelchair": {
             "kind": "categorical",
-            "total": 8246,
-            "known": 161,
-            "unknown": 8085,
-            "unknownPercent": 98.05,
+            "total": 8256,
+            "known": 165,
+            "unknown": 8091,
+            "unknownPercent": 98.0,
             "knownCategoryCount": 3,
             "categories": [
                 {
                     "value": "yes",
-                    "count": 128,
-                    "percent": 79.5,
+                    "count": 132,
+                    "percent": 80.0,
                     "color": "#91bfdb"
                 },
                 {
                     "value": "no",
                     "count": 24,
-                    "percent": 14.91,
+                    "percent": 14.55,
                     "color": "#fc8d59"
                 },
                 {
                     "value": "limited",
                     "count": 9,
-                    "percent": 5.59,
+                    "percent": 5.45,
                     "color": "#ffffbf"
                 }
             ],
             "dominant": {
                 "value": "yes",
-                "count": 128,
-                "percent": 79.5,
+                "count": 132,
+                "percent": 80.0,
                 "color": "#91bfdb"
             },
-            "shannonEntropy": 0.627316,
-            "effectiveDiversity": 1.872578,
-            "lengthFeatureCount": 8246,
-            "totalLengthKm": 323.534904,
-            "unknownLengthKm": 318.142786,
+            "shannonEntropy": 0.617593,
+            "effectiveDiversity": 1.854459,
+            "lengthFeatureCount": 8256,
+            "totalLengthKm": 323.75814,
+            "unknownLengthKm": 318.317831,
             "lengthKmByCategory": {
-                "yes": 3.800277,
+                "yes": 3.848467,
                 "no": 1.291036,
                 "limited": 0.300805
             },
@@ -771,35 +771,35 @@
         },
         "age": {
             "kind": "numeric",
-            "total": 20071,
-            "known": 20071,
-            "unknown": 0,
-            "unknownPercent": 0.0,
+            "total": 20070,
+            "known": 20055,
+            "unknown": 15,
+            "unknownPercent": 0.07,
             "invalid": 0,
-            "min": 0.005476,
-            "max": 22.349076,
-            "mean": 3.736772,
-            "median": 4.013689,
+            "min": 0.008214,
+            "max": 22.351814,
+            "mean": 3.74203,
+            "median": 4.016427,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 3102,
+                    "count": 3088,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 5409,
+                    "count": 5405,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 10226,
+                    "count": 10228,
                     "color": "#21918c"
                 },
                 {
@@ -851,35 +851,35 @@
         },
         "n_revs": {
             "kind": "numeric",
-            "total": 20071,
-            "known": 20069,
-            "unknown": 0,
-            "unknownPercent": 0.0,
+            "total": 20070,
+            "known": 20053,
+            "unknown": 15,
+            "unknownPercent": 0.07,
             "invalid": 2,
             "min": 1.0,
             "max": 67.0,
-            "mean": 2.108476,
+            "mean": 2.107465,
             "median": 1.0,
             "bins": [
                 {
                     "label": "0–<5",
                     "lower": 0.0,
                     "upper": 5.0,
-                    "count": 18317,
+                    "count": 18308,
                     "color": "#1d1147"
                 },
                 {
                     "label": "5–<10",
                     "lower": 5.0,
                     "upper": 10.0,
-                    "count": 1470,
+                    "count": 1463,
                     "color": "#51127c"
                 },
                 {
                     "label": "10–<15",
                     "lower": 10.0,
                     "upper": 15.0,
-                    "count": 212,
+                    "count": 211,
                     "color": "#832681"
                 },
                 {
@@ -893,7 +893,7 @@
                     "label": "20–<25",
                     "lower": 20.0,
                     "upper": 25.0,
-                    "count": 15,
+                    "count": 16,
                     "color": "#e75263"
                 },
                 {

@@ -1,28 +1,54 @@
 [
     {
-        "id": 193293308,
-        "user": "alexandre_bessi",
-        "uid": 24751445,
-        "comment": "ajuste de sentido e acesso de via de terra",
-        "created_at": "2026-12-14T17:17:06Z",
-        "changeset_changes_count": 4,
-        "oswm_changes_count": 1,
-        "changes_count": 4,
-        "additions": 1,
-        "modifications": 0,
-        "deletions": 0
-    },
-    {
-        "id": 193258143,
+        "id": 193308495,
         "user": "Victor 2015",
         "uid": 2622158,
         "comment": "Atualizações e correções",
-        "created_at": "2026-12-14T02:07:08Z",
-        "changeset_changes_count": 352,
-        "oswm_changes_count": 1,
-        "changes_count": 352,
+        "created_at": "2026-12-15T02:17:23Z",
+        "changeset_changes_count": 584,
+        "oswm_changes_count": 9,
+        "changes_count": 584,
         "additions": 0,
-        "modifications": 1,
+        "modifications": 9,
+        "deletions": 0
+    },
+    {
+        "id": 193329634,
+        "user": "kaartense",
+        "uid": 10292935,
+        "comment": "Fixed road classification gaps. #Brazil #Kaart 2026",
+        "created_at": "2026-12-15T13:34:30Z",
+        "changeset_changes_count": 15,
+        "oswm_changes_count": 7,
+        "changes_count": 15,
+        "additions": 0,
+        "modifications": 7,
+        "deletions": 0
+    },
+    {
+        "id": 193322861,
+        "user": "Henri Riehs",
+        "uid": 1828271,
+        "comment": "edit",
+        "created_at": "2026-12-15T10:55:11Z",
+        "changeset_changes_count": 2,
+        "oswm_changes_count": 2,
+        "changes_count": 2,
+        "additions": 0,
+        "modifications": 2,
+        "deletions": 0
+    },
+    {
+        "id": 193322695,
+        "user": "Henri Riehs",
+        "uid": 1828271,
+        "comment": "edit",
+        "created_at": "2026-12-15T10:51:56Z",
+        "changeset_changes_count": 3,
+        "oswm_changes_count": 2,
+        "changes_count": 3,
+        "additions": 0,
+        "modifications": 2,
         "deletions": 0
     }
 ]

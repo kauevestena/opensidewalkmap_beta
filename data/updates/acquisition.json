@@ -2,8 +2,8 @@
     "provider": "geofabrik_pbf",
     "region": "sul",
     "source_url": "https://download.geofabrik.de/south-america/brazil/sul/sul-latest.osm.pbf",
-    "snapshot_timestamp": "2026-12-11T21:21:20Z",
-    "acquired_at": "2026-12-12T23:27:12Z",
-    "sha256": "95d2e37f30ff350e095c36be9a2c6cf1d3d7a2987c9c16379564f18bcb1cab9b",
+    "snapshot_timestamp": "2026-12-15T21:21:14Z",
+    "acquired_at": "2026-12-16T03:17:18Z",
+    "sha256": "eea051f428559a8624b7696747763c9c32244582aaacbc977213904e49b5260b",
     "cache_hit": false
 }

@@ -126,7 +126,8 @@
             "Rua Silvestre Kalenetz",
             "Rua João Bettega",
             "Rua Doutor Joaquim Ignácio Silveira da Motta",
-            "Avenida Coronel Francisco Heráclito dos Santos"
+            "Avenida Coronel Francisco Heráclito dos Santos",
+            "Rua Mariano Torres"
         ],
         "wheelchair": [
             "no",
@@ -1345,7 +1346,9 @@
             "Rua Padre Isaias de Andrade",
             "Rua Diogo Mugiatti",
             "Travessa Oliveira Bello",
-            "Rua Paulo Setúbal"
+            "Rua Paulo Setúbal",
+            "Rua Mariano Torres",
+            "Rua Tibagi"
         ],
         "wheelchair": [
             "yes"
@@ -1768,7 +1771,6 @@
             "80"
         ],
         "ref": [
-            "BR-277",
             "PR-418",
             "PR-415"
         ],
@@ -1889,9 +1891,7 @@
             "Avenida Canal Belém (Marginal Leste)",
             "Ciclovia Parque Bacacheri",
             "Rua Capitão Zeppin",
-            "Marginal da BR-277",
             "Rua João Negrão",
-            "Rua Miguel Caluf",
             "Rua Presidente Rodrigo Otávio",
             "Avenida Sete de Setembro",
             "Rua Doutor Claudino dos Santos",
@@ -2041,6 +2041,7 @@
             "Marginal BR-116",
             "Rua Nádia Leuch Rymanski",
             "Passarela Sion",
+            "Marginal da BR-277",
             "Passarela Peladeiro",
             "Rua Tenente Ricardo Kirch",
             "Rua Djalma Ferreira Maciel",
@@ -2247,7 +2248,6 @@
             "Avenida Nossa Senhora da Penha",
             "Acesso a escola",
             "Galeria Ritz",
-            "Travessia Perigosa",
             "Harmony Village Condominium",
             "Travessa Oliveira Bello",
             "Residencial Escorsin",
@@ -2433,12 +2433,14 @@
             "Rua Bromélias",
             "Rua Affonso de Loyola e Silva Filho",
             "Rua Bom Jesus de Iguape",
+            "Avenida Coronel Francisco Heráclito dos Santos",
             "Galeria Andrade",
             "Rua Rodolpho Zaninelli",
             "Acesso SICRIDE/NUCRIA",
             "Rua Júlia Wanderley",
             "Caminho do campo",
             "Rua Engenheiro Leão Sounis",
+            "Rua Miguel Caluf",
             "Rua Bôrtolo Gusso",
             "Rua Frederico Guilherme Virmond",
             "Avenida Henry Ford",
@@ -2677,7 +2679,9 @@
             "merge_to_left",
             "right",
             "through",
-            "through|right"
+            "through|right",
+            "through|through|through|through",
+            "left|through|through|right"
         ],
         "official_name": [
             "Praça do Redentor"
@@ -2818,6 +2822,7 @@
             "2025-01-10",
             "2026-09-11",
             "2026-10-30",
+            "2026-10-22",
             "2025-02-08",
             "2026-03-19",
             "2026-10-15"

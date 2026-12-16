@@ -4,38 +4,70 @@
     <title>OSWM Watcher Changeset Activity - Curitiba</title>
     <link>https://kauevestena.github.io/opensidewalkmap_beta/hub/watcher/index.html</link>
     <description>OSM changeset activity monitoring and deletion watch for OpenSidewalkMap interest features in Curitiba.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 04:03:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:27:38 GMT</lastBuildDate>
     <item>
-        <title>[Activity] OSM Changeset 193293308 by alexandre_bessi (1 additions, 0 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/193293308</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193293308&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/alexandre_bessi&quot;&gt;alexandre_bessi&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; ajuste de sentido e acesso de via de terra&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 1&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 0&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193293308&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193293308&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Mon, 14 Dec 2026 17:17:06 GMT</pubDate>
-        <guid isPermaLink="false">activity_193293308</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 193258143 by Victor 2015 (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/193258143</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193258143&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Victor 2015&quot;&gt;Victor 2015&lt;/a&gt;&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193308495 by Victor 2015 (0 additions, 9 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193308495</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193308495&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Victor 2015&quot;&gt;Victor 2015&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Atualizações e correções&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 9&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193258143&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193258143&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193308495&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193308495&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Mon, 14 Dec 2026 02:07:08 GMT</pubDate>
-        <guid isPermaLink="false">activity_193258143</guid>
+        <pubDate>Tue, 15 Dec 2026 02:17:23 GMT</pubDate>
+        <guid isPermaLink="false">activity_193308495</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193329634 by kaartense (0 additions, 7 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193329634</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193329634&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/kaartense&quot;&gt;kaartense&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Fixed road classification gaps. #Brazil #Kaart 2026&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 7&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193329634&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193329634&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Tue, 15 Dec 2026 13:34:30 GMT</pubDate>
+        <guid isPermaLink="false">activity_193329634</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193322861 by Henri Riehs (0 additions, 2 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193322861</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193322861&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Henri Riehs&quot;&gt;Henri Riehs&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; edit&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193322861&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193322861&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Tue, 15 Dec 2026 10:55:11 GMT</pubDate>
+        <guid isPermaLink="false">activity_193322861</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193322695 by Henri Riehs (0 additions, 2 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193322695</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193322695&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Henri Riehs&quot;&gt;Henri Riehs&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; edit&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193322695&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193322695&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Tue, 15 Dec 2026 10:51:56 GMT</pubDate>
+        <guid isPermaLink="false">activity_193322695</guid>
     </item>
 </channel>
 </rss>
