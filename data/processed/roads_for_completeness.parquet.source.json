@@ -1,3 +1,8 @@
 {
-    "provider": "overpass"
+    "provider": "geofabrik_city_replication",
+    "source_url": "https://download.geofabrik.de/south-america/brazil/sul/updates",
+    "sequence": 2553,
+    "sha256": "ab6faa7c18ce1c1186eea8bcb71da2be3e29309f9dda405a4713c3743e143b21",
+    "snapshot_timestamp": "2026-12-15T21:21:14Z",
+    "acquired_at": "2026-12-16T15:53:56Z"
 }

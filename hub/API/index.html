@@ -708,7 +708,7 @@
             <div class="glass-panel info-card">
                 <h2>Serverless API Details</h2>
                 <p>OSWM exposes processed city datasets and their ISO-aligned JSON metadata as static files hosted on GitHub Pages. Every data endpoint links to its metadata record.</p>
-                <p id="data-generated-at">Data generated: <time datetime="2026-12-16T03:18:31Z">2026-12-16 03:18:31 UTC</time></p>
+                <p id="data-generated-at">Data generated: <time datetime="2026-12-16T15:52:38Z">2026-12-16 15:52:38 UTC</time></p>
                 <div class="base-url-box" id="base-url-display"></div>
             </div>
 
@@ -1229,6 +1229,23 @@ print(data)</pre>
     "path": "metadata/raw/index.json",
     "format": "JSON",
     "description": "Unfiltered pedestrian-network extracts acquired for the configured node area. This collection mirrors data/raw without changing the source data directory.",
+    "capabilities": {
+      "action": "preview-json",
+      "action_label": "Preview JSON",
+      "snippets": [
+        "javascript",
+        "python",
+        "curl"
+      ]
+    },
+    "deliverable": "metadata",
+    "metadata_path": null
+  },
+  {
+    "category": "Collection Metadata",
+    "path": "metadata/replication/index.json",
+    "format": "JSON",
+    "description": "Published data products stored below data/replication. This collection mirrors data/replication without changing the source data directory.",
     "capabilities": {
       "action": "preview-json",
       "action_label": "Preview JSON",
@@ -3642,6 +3659,38 @@ print(data)</pre>
   },
   {
     "category": "Map Data Assets",
+    "path": "data/replication/city.osm.pbf",
+    "format": "File",
+    "description": "Asset file: city.osm.pbf",
+    "capabilities": {
+      "action": "download-resource",
+      "action_label": "Download File",
+      "snippets": [
+        "curl"
+      ]
+    },
+    "deliverable": "map_data",
+    "metadata_path": "metadata/replication/city.osm.pbf.metadata.json"
+  },
+  {
+    "category": "Map Data Assets",
+    "path": "data/replication/city.osm.pbf.refresh.json",
+    "format": "JSON",
+    "description": "Asset file: city.osm.pbf.refresh.json",
+    "capabilities": {
+      "action": "preview-json",
+      "action_label": "Preview JSON",
+      "snippets": [
+        "javascript",
+        "python",
+        "curl"
+      ]
+    },
+    "deliverable": "map_data",
+    "metadata_path": "metadata/replication/city.osm.pbf.refresh.json.metadata.json"
+  },
+  {
+    "category": "Map Data Assets",
     "path": "data/snapshots/node_summary.json",
     "format": "JSON",
     "description": "Asset file: node_summary.json",
@@ -4321,6 +4370,40 @@ print(data)</pre>
     "path": "metadata/raw/sidewalks.parquet.metadata.json",
     "format": "JSON",
     "description": "Unfiltered pedestrian-network extracts acquired for the configured node area. This record describes the GeoParquet distribution at data/raw/sidewalks.parquet.",
+    "capabilities": {
+      "action": "preview-json",
+      "action_label": "Preview JSON",
+      "snippets": [
+        "javascript",
+        "python",
+        "curl"
+      ]
+    },
+    "deliverable": "metadata",
+    "metadata_path": null
+  },
+  {
+    "category": "Replication Metadata",
+    "path": "metadata/replication/city.osm.pbf.metadata.json",
+    "format": "JSON",
+    "description": "Published data products stored below data/replication. This record describes the PBF distribution at data/replication/city.osm.pbf.",
+    "capabilities": {
+      "action": "preview-json",
+      "action_label": "Preview JSON",
+      "snippets": [
+        "javascript",
+        "python",
+        "curl"
+      ]
+    },
+    "deliverable": "metadata",
+    "metadata_path": null
+  },
+  {
+    "category": "Replication Metadata",
+    "path": "metadata/replication/city.osm.pbf.refresh.json.metadata.json",
+    "format": "JSON",
+    "description": "Published data products stored below data/replication. This record describes the JSON distribution at data/replication/city.osm.pbf.refresh.json.",
     "capabilities": {
       "action": "preview-json",
       "action_label": "Preview JSON",
@@ -6500,6 +6583,23 @@ print(data)</pre>
     },
     "deliverable": "map_data",
     "metadata_path": "metadata/raw/index.json"
+  },
+  {
+    "category": "Folder Indexes",
+    "path": "data/replication/index.json",
+    "format": "JSON",
+    "description": "Folder-level data index describing files and subdirectories available inside the 'replication' folder.",
+    "capabilities": {
+      "action": "preview-json",
+      "action_label": "Preview JSON",
+      "snippets": [
+        "javascript",
+        "python",
+        "curl"
+      ]
+    },
+    "deliverable": "map_data",
+    "metadata_path": "metadata/replication/index.json"
   },
   {
     "category": "Folder Indexes",
