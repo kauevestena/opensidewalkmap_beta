@@ -1,7 +1,7 @@
 {
     "metadata": {
         "city": "Curitiba",
-        "generated_at": "2026-12-16T15:54:12.628196+00:00",
+        "generated_at": "2026-12-17T14:39:08.415346+00:00",
         "bounds": [
             -49.38914,
             -25.6435043,
@@ -468,7 +468,7 @@
                         },
                         {
                             "timestamp": "2026-12-16",
-                            "road_length": 1210722.9,
+                            "road_length": 1210741.6,
                             "footway_length": 365158.0,
                             "sidewalk_length": 283035.3,
                             "footway_ratio": 0.3016,
@@ -2518,7 +2518,7 @@
                         },
                         {
                             "timestamp": "2026-12-16",
-                            "road_length": 296679.4,
+                            "road_length": 296700.9,
                             "footway_length": 30759.5,
                             "sidewalk_length": 12612.9,
                             "footway_ratio": 0.1037,
@@ -2584,7 +2584,7 @@
                         },
                         {
                             "timestamp": "2026-12-16",
-                            "road_length": 305598.5,
+                            "road_length": 305595.7,
                             "footway_length": 155262.8,
                             "sidewalk_length": 126596.2,
                             "footway_ratio": 0.5081,
@@ -8594,7 +8594,7 @@
                         },
                         {
                             "timestamp": "2026-12-16",
-                            "road_length": 77584.6,
+                            "road_length": 77581.8,
                             "footway_length": 2545.6,
                             "sidewalk_length": 1036.6,
                             "footway_ratio": 0.0328,
@@ -9254,7 +9254,7 @@
                         },
                         {
                             "timestamp": "2026-12-16",
-                            "road_length": 62841.2,
+                            "road_length": 62862.7,
                             "footway_length": 2705.0,
                             "sidewalk_length": 1225.6,
                             "footway_ratio": 0.043,
@@ -29916,7 +29916,7 @@
                         },
                         {
                             "timestamp": "2026-12-16",
-                            "road_length": 22833.6,
+                            "road_length": 22830.8,
                             "footway_length": 308.0,
                             "sidewalk_length": 39.1,
                             "footway_ratio": 0.0135,
@@ -34470,11 +34470,11 @@
                         },
                         {
                             "timestamp": "2026-12-16",
-                            "road_length": 13115.8,
+                            "road_length": 13137.3,
                             "footway_length": 439.6,
                             "sidewalk_length": 276.2,
                             "footway_ratio": 0.0335,
-                            "sidewalk_ratio": 0.0211,
+                            "sidewalk_ratio": 0.021,
                             "surface_ratio": 0.6667,
                             "smoothness_ratio": 0.0,
                             "width_ratio": 0.0,
@@ -108394,7 +108394,7 @@
                         },
                         {
                             "timestamp": "2026-12-16",
-                            "road_length": 6159.5,
+                            "road_length": 6153.9,
                             "footway_length": 117.0,
                             "sidewalk_length": 0.0,
                             "footway_ratio": 0.019,
@@ -111826,7 +111826,7 @@
                         },
                         {
                             "timestamp": "2026-12-16",
-                            "road_length": 5463.3,
+                            "road_length": 5466.0,
                             "footway_length": 67.7,
                             "sidewalk_length": 0.0,
                             "footway_ratio": 0.0124,
@@ -129712,11 +129712,11 @@
                         },
                         {
                             "timestamp": "2026-12-16",
-                            "road_length": 5831.2,
+                            "road_length": 5852.7,
                             "footway_length": 416.9,
                             "sidewalk_length": 276.2,
-                            "footway_ratio": 0.0715,
-                            "sidewalk_ratio": 0.0474,
+                            "footway_ratio": 0.0712,
+                            "sidewalk_ratio": 0.0472,
                             "surface_ratio": 0.6818,
                             "smoothness_ratio": 0.0,
                             "width_ratio": 0.0,
@@ -414704,7 +414704,7 @@
                         },
                         {
                             "timestamp": "2026-12-16",
-                            "road_length": 1608.7,
+                            "road_length": 1603.2,
                             "footway_length": 0.0,
                             "sidewalk_length": 0.0,
                             "footway_ratio": 0.0,
@@ -421436,7 +421436,7 @@
                         },
                         {
                             "timestamp": "2026-12-16",
-                            "road_length": 1355.8,
+                            "road_length": 1358.5,
                             "footway_length": 30.9,
                             "sidewalk_length": 0.0,
                             "footway_ratio": 0.0228,
@@ -498326,11 +498326,11 @@
                         },
                         {
                             "timestamp": "2026-12-16",
-                            "road_length": 1489.5,
+                            "road_length": 1510.9,
                             "footway_length": 276.2,
                             "sidewalk_length": 276.2,
-                            "footway_ratio": 0.1854,
-                            "sidewalk_ratio": 0.1854,
+                            "footway_ratio": 0.1828,
+                            "sidewalk_ratio": 0.1828,
                             "surface_ratio": 0.8462,
                             "smoothness_ratio": 0.0,
                             "width_ratio": 0.0,
