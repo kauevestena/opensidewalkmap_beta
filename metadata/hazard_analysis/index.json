@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-17T14:39:26+00:00",
+    "updated": "2026-12-18T14:11:38+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-16T21:21:18Z",
-      "Data Pre-Processing": "2026-12-17T14:37:03Z",
+      "Data Fetching": "2026-12-17T21:20:51Z",
+      "Data Pre-Processing": "2026-12-18T14:09:28Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-17T14:39:26Z",
+      "Statistical Charts": "2026-12-18T14:11:38Z",
       "Wiki check for keys": "2026-12-13T23:46:46Z",
-      "Data Quality Tool": "2026-12-17T14:38:26Z",
+      "Data Quality Tool": "2026-12-18T14:10:45Z",
       "Versioning Data": "2026-12-13T23:44:21Z",
-      "Completeness Analysis": "2026-12-17T14:39:11Z",
+      "Completeness Analysis": "2026-12-18T14:11:26Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
-      "Pipeline Success": "2026-12-16T18:11:48Z"
+      "Pipeline Success": "2026-12-17T14:45:23Z"
     }
   },
   "lineage": {
@@ -105,7 +105,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-17T14:39:26+00:00",
+    "generated_at": "2026-12-18T14:11:38+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
@@ -244,7 +244,7 @@
       "byte_size": 3551,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e973658c927774f66f17f9b32770f0be6aca552cbe2adbc00b4c0622cd5448f8"
+        "value": "d7a4c5cc7146f04b55bab3520304fe33128896aa51609d728a43a52e26239982"
       }
     },
     {
@@ -280,7 +280,7 @@
       "byte_size": 2096,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "6a15406db6fec9ec1ac6708e3d8e3520f924c30ebbad5ad0c5f5581318eeb836"
+        "value": "2fb2e48c6538e6c812f3aa59ae33fa8b6bb1200b57f74e6f33be0902b9c3f6f5"
       }
     },
     {

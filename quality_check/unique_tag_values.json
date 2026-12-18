@@ -2,7 +2,6 @@
     "sidewalks": {
         "highway": [
             "footway",
-            "residential",
             "path",
             "steps"
         ],

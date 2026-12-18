@@ -34,19 +34,19 @@
   ],
   "spatial": null,
   "temporal": {
-    "updated": "2026-12-17T14:39:26+00:00",
+    "updated": "2026-12-18T14:11:38+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-16T21:21:18Z",
-      "Data Pre-Processing": "2026-12-17T14:37:03Z",
+      "Data Fetching": "2026-12-17T21:20:51Z",
+      "Data Pre-Processing": "2026-12-18T14:09:28Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-17T14:39:26Z",
+      "Statistical Charts": "2026-12-18T14:11:38Z",
       "Wiki check for keys": "2026-12-13T23:46:46Z",
-      "Data Quality Tool": "2026-12-17T14:38:26Z",
+      "Data Quality Tool": "2026-12-18T14:10:45Z",
       "Versioning Data": "2026-12-13T23:44:21Z",
-      "Completeness Analysis": "2026-12-17T14:39:11Z",
+      "Completeness Analysis": "2026-12-18T14:11:26Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
-      "Pipeline Success": "2026-12-16T18:11:48Z"
+      "Pipeline Success": "2026-12-17T14:45:23Z"
     }
   },
   "lineage": {
@@ -69,7 +69,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-17T14:39:26+00:00",
+    "generated_at": "2026-12-18T14:11:38+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
@@ -87,7 +87,7 @@
     "byte_size": 3709,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "57ab8244be89c0a8aa6011f274bdd476bccf42842a5bd9482d1a48666665a8fd"
+      "value": "2e579238e41a29efd6cb757da4848b3efc3f27b0f5a030a37736eb7e0a119278"
     }
   },
   "links": [
