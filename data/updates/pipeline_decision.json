@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T14:09:10Z",
+  "checked_at": "2026-12-19T13:27:15Z",
   "mode": "generate",
   "reason": "unpublished_replication_checkpoint",
   "watcher_status": 0,
   "force": false,
-  "current_codebase_revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
+  "current_codebase_revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
   "recorded_codebase_revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
   "missing_raw": [],
   "missing_required": []
