@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-19T13:29:43+00:00",
+    "updated": "2026-12-20T13:40:29+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-18T21:21:19Z",
-      "Data Pre-Processing": "2026-12-19T13:27:33Z",
+      "Data Fetching": "2026-12-19T21:20:56Z",
+      "Data Pre-Processing": "2026-12-20T13:38:03Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-19T13:29:43Z",
+      "Statistical Charts": "2026-12-20T13:40:29Z",
       "Wiki check for keys": "2026-12-13T23:46:46Z",
-      "Data Quality Tool": "2026-12-19T13:28:47Z",
+      "Data Quality Tool": "2026-12-20T13:39:25Z",
       "Versioning Data": "2026-12-13T23:44:21Z",
-      "Completeness Analysis": "2026-12-19T13:29:28Z",
+      "Completeness Analysis": "2026-12-20T13:40:09Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
-      "OSWM Codebase Revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
-      "Pipeline Success": "2026-12-18T14:15:53Z"
+      "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
+      "Pipeline Success": "2026-12-19T13:35:01Z"
     }
   },
   "lineage": {
@@ -105,7 +105,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-19T13:29:43+00:00",
+    "generated_at": "2026-12-20T13:40:29+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -124,7 +124,7 @@
       "byte_size": 3020,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e9a7b6c269923d32642b9ee4cb7010b08c9c68b90a59cdce9f26bb51cb3e6cee"
+        "value": "49b45b8e2cd7fde20d0f110cbb92a4e7d2117f7a76aa82573911c635997b8862"
       }
     },
     {
@@ -157,10 +157,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/routing/network.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 7670664,
+      "byte_size": 7670665,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "fbc90143a33cb5091bc31b473194cb82f729954beed9a403482b51d8188ff683"
+        "value": "59b15ea073ff69a13fce18c05992ec38f2a9f2cf3279a52662f80ba80309e8ae"
       }
     },
     {
@@ -196,7 +196,7 @@
       "byte_size": 218,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "c6e21cd0908c58e9c856432c9b5872e2a3c7bb1181c18c323aeb1145f209e5af"
+        "value": "6532cfbe78b9ca68538b0b7c9e7bd6096c8baa048c30e7d3cdedbe7a336dd2b1"
       }
     }
   ],

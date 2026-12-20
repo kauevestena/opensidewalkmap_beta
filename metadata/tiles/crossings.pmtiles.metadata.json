@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-19T13:29:43+00:00",
+    "updated": "2026-12-20T13:40:29+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-18T21:21:19Z",
-      "Data Pre-Processing": "2026-12-19T13:27:33Z",
+      "Data Fetching": "2026-12-19T21:20:56Z",
+      "Data Pre-Processing": "2026-12-20T13:38:03Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-19T13:29:43Z",
+      "Statistical Charts": "2026-12-20T13:40:29Z",
       "Wiki check for keys": "2026-12-13T23:46:46Z",
-      "Data Quality Tool": "2026-12-19T13:28:47Z",
+      "Data Quality Tool": "2026-12-20T13:39:25Z",
       "Versioning Data": "2026-12-13T23:44:21Z",
-      "Completeness Analysis": "2026-12-19T13:29:28Z",
+      "Completeness Analysis": "2026-12-20T13:40:09Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
-      "OSWM Codebase Revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
-      "Pipeline Success": "2026-12-18T14:15:53Z"
+      "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
+      "Pipeline Success": "2026-12-19T13:35:01Z"
     }
   },
   "lineage": {
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-19T13:29:43+00:00",
+    "generated_at": "2026-12-20T13:40:29+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -118,10 +118,10 @@
     "download_url": "https://kauevestena.github.io/opensidewalkmap_beta/data/tiles/crossings.pmtiles",
     "media_type": "application/vnd.pmtiles",
     "format": "PMTiles",
-    "byte_size": 2688441,
+    "byte_size": 2688526,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "21cc4a26303276d50a001b414db96a6bcdb6451697782d626126fcdd875959b3"
+      "value": "aa7f0c4bec489ebc6601d0b952e285c8bcbd4f587f1b41cbc26063f8cf3e6b95"
     }
   },
   "links": [
