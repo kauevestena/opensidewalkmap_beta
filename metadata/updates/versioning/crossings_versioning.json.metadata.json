@@ -65,19 +65,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-20T13:40:29+00:00",
+    "updated": "2026-12-20T14:26:14+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-19T21:20:56Z",
-      "Data Pre-Processing": "2026-12-20T13:38:03Z",
+      "Data Pre-Processing": "2026-12-20T14:23:54Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-20T13:40:29Z",
-      "Wiki check for keys": "2026-12-13T23:46:46Z",
-      "Data Quality Tool": "2026-12-20T13:39:25Z",
-      "Versioning Data": "2026-12-13T23:44:21Z",
+      "Statistical Charts": "2026-12-20T14:24:05Z",
+      "Wiki check for keys": "2026-12-20T14:26:14Z",
+      "Data Quality Tool": "2026-12-20T14:23:59Z",
+      "Versioning Data": "2026-12-20T14:23:50Z",
       "Completeness Analysis": "2026-12-20T13:40:09Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-19T13:35:01Z"
+      "Pipeline Success": "2026-12-20T13:46:26Z"
     }
   },
   "lineage": {
@@ -100,7 +100,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-20T13:40:29+00:00",
+    "generated_at": "2026-12-20T14:26:14+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -115,10 +115,10 @@
     "download_url": "https://kauevestena.github.io/opensidewalkmap_beta/data/updates/versioning/crossings_versioning.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 136428,
+    "byte_size": 136605,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "ce167790dcc81de0ecf9bb5676882c8db46fd4218807491abd0e702e67339b8c"
+      "value": "1afda3c6a34964e537e7b155e71f3f5cbc2c4144021069461a67878b3fe24f9f"
     }
   },
   "links": [
