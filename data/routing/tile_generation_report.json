@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "source_sha256": "1f2c97a0525a9c7665ca46726764b79c0cd46c284ea5b75e3f56368a290b4825",
+  "source_sha256": "f0cb0aa76a4a180cf75801449723d25415fdc48dd6c3daf9bc0b6798478e31af",
   "source": "network.parquet",
   "source_layer": "routing",
   "input_features": 17228,
-  "filesize": 7670664
+  "filesize": 7669909
 }

@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-21T17:06:12+00:00",
+    "updated": "2026-12-23T15:04:43+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-20T21:21:20Z",
-      "Data Pre-Processing": "2026-12-21T17:02:36Z",
+      "Data Fetching": "2026-12-22T21:21:12Z",
+      "Data Pre-Processing": "2026-12-23T15:02:35Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-21T17:06:12Z",
+      "Statistical Charts": "2026-12-23T15:04:43Z",
       "Wiki check for keys": "2026-12-20T14:26:14Z",
-      "Data Quality Tool": "2026-12-21T17:03:52Z",
+      "Data Quality Tool": "2026-12-23T15:03:47Z",
       "Versioning Data": "2026-12-20T14:23:50Z",
-      "Completeness Analysis": "2026-12-21T17:04:35Z",
+      "Completeness Analysis": "2026-12-23T15:04:29Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-20T13:46:26Z"
+      "Pipeline Success": "2026-12-21T17:11:32Z"
     }
   },
   "lineage": {
@@ -105,7 +105,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-21T17:06:12+00:00",
+    "generated_at": "2026-12-23T15:04:43+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -120,10 +120,10 @@
     "download_url": "https://kauevestena.github.io/opensidewalkmap_beta/data/hazard_analysis/hazard.pmtiles",
     "media_type": "application/vnd.pmtiles",
     "format": "PMTiles",
-    "byte_size": 55910500,
+    "byte_size": 55905952,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "2d16d25bc0b8c7d069833bb5b9198cec5e264bca924c0db0452934407f57d238"
+      "value": "be654bc9988041f139018138d8a26415218d0a57e763cdabfadc48ccb676f220"
     }
   },
   "links": [
