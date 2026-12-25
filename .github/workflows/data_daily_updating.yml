@@ -33,6 +33,5 @@ jobs:
     with:
       mode: daily
       core_ref: main
-      replication_node: curitiba
       dry_run: ${{ github.ref != 'refs/heads/main' }}
       force_regeneration: ${{ github.event_name == 'push' || inputs.force_regeneration || false }}

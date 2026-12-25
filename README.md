@@ -35,19 +35,12 @@ used as contextual terrain evidence, not surveyed sidewalk or cross slope.
 
 ## Creating a new node
 
-After creating a repository from this template, GitHub Pages must be enabled
-once before the included deployment workflow can publish the node.
-
-1. Open the new repository on GitHub.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
-4. Do not create a suggested Pages workflow. This template already provides
-   `.github/workflows/deploy_pages.yml`.
-5. Run the node setup and data-generation workflows as instructed for the new
-   node. Then run `deploy_pages`, or push a generated site change that triggers
-   it.
-6. Confirm that the deployment succeeds and that the node is available at
-   `https://<owner>.github.io/<repository>/`.
+1. Create a repository from this template. Set the city name, `CITY_SHORTNAME`, boundary settings, GitHub owner and repository in `config.py`.
+2. Follow the [local setup instructions](https://github.com/kauevestena/oswm_codebase#local-development) to install the build engine. From the new node root, preview `python oswm_codebase/node_outputs.py --root . reset-node`. Run it with `--apply` to clear inherited Curitiba products, then commit the cleanup and your configuration.
+3. For a local preview, run `bash oswm_codebase/runners/daily.sh`. The first run creates the boundary and Geofabrik city checkpoint.
+4. Add your city to the [OSWM index map](https://github.com/kauevestena/opensidewalkmap#add-or-update-a-node) and assign an unused day in its quarterly refresh table. Use the same ID as `CITY_SHORTNAME`.
+5. In **Settings → Pages**, set the source to **GitHub Actions**. The template includes `.github/workflows/pages.yml`.
+6. Run **data_daily_updating**. It builds the first publication and dispatches **deploy_pages**. Verify the result at `https://<owner>.github.io/<repository>/`.
 
 ### Organization repositories
 
