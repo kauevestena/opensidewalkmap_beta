@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-24T15:04:17+00:00",
+    "updated": "2026-12-25T15:15:57+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-23T21:21:27Z",
-      "Data Pre-Processing": "2026-12-24T15:02:36Z",
+      "Data Fetching": "2026-12-24T21:21:14Z",
+      "Data Pre-Processing": "2026-12-25T15:14:03Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-24T15:04:17Z",
+      "Statistical Charts": "2026-12-25T15:15:57Z",
       "Wiki check for keys": "2026-12-20T14:26:14Z",
-      "Data Quality Tool": "2026-12-24T15:03:34Z",
+      "Data Quality Tool": "2026-12-25T15:15:07Z",
       "Versioning Data": "2026-12-20T14:23:50Z",
-      "Completeness Analysis": "2026-12-24T15:04:03Z",
+      "Completeness Analysis": "2026-12-25T15:15:40Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-23T15:11:20Z"
+      "Pipeline Success": "2026-12-24T15:10:17Z"
     }
   },
   "lineage": {
@@ -103,11 +103,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-24T15:04:17+00:00",
+    "generated_at": "2026-12-25T15:15:57+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "commit_date": "2026-12-18T16:16:26-03:00"
+      "commit": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769",
+      "commit_date": "2026-12-24T19:54:02-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -118,10 +118,10 @@
     "download_url": "https://kauevestena.github.io/opensidewalkmap_beta/data/tiles/stairways.pmtiles",
     "media_type": "application/vnd.pmtiles",
     "format": "PMTiles",
-    "byte_size": 2063531,
+    "byte_size": 2077147,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "9c7cf3b495dcf566c4097701ed6c2e44c87523d6c74daffac43c2c4dfe6f4bdc"
+      "value": "582da360faf60de03997dae2491b5de178c148c569ae15ed9b1dcd5b68a2cdbf"
     }
   },
   "links": [

@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-24T15:04:17+00:00",
+    "updated": "2026-12-25T15:15:57+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-23T21:21:27Z",
-      "Data Pre-Processing": "2026-12-24T15:02:36Z",
+      "Data Fetching": "2026-12-24T21:21:14Z",
+      "Data Pre-Processing": "2026-12-25T15:14:03Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-24T15:04:17Z",
+      "Statistical Charts": "2026-12-25T15:15:57Z",
       "Wiki check for keys": "2026-12-20T14:26:14Z",
-      "Data Quality Tool": "2026-12-24T15:03:34Z",
+      "Data Quality Tool": "2026-12-25T15:15:07Z",
       "Versioning Data": "2026-12-20T14:23:50Z",
-      "Completeness Analysis": "2026-12-24T15:04:03Z",
+      "Completeness Analysis": "2026-12-25T15:15:40Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-23T15:11:20Z"
+      "Pipeline Success": "2026-12-24T15:10:17Z"
     }
   },
   "lineage": {
@@ -105,11 +105,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-24T15:04:17+00:00",
+    "generated_at": "2026-12-25T15:15:57+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "commit_date": "2026-12-18T16:16:26-03:00"
+      "commit": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769",
+      "commit_date": "2026-12-24T19:54:02-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -124,7 +124,7 @@
       "byte_size": 3020,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "4d1dde1298e919f9db3ff9724232da27d87cb3fc4d10040f7174f16d3a53474e"
+        "value": "a48a7ae44a351aba07463361a2e7ebe0c67e39b6405bbe226ee7b27fde9c39b0"
       }
     },
     {
@@ -133,10 +133,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/routing/network.oswmg.metadata.json",
       "media_type": "application/octet-stream",
       "format": "OSWM Binary Graph",
-      "byte_size": 4390304,
+      "byte_size": 4387692,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "9767e753999324ab63cf611f15a25ba65932b32e2cbc0d22ed7b3cd4cb66d942"
+        "value": "22797be878cda45826dce182bb91c8de869c56c91f05917a33628b779fa6ca7d"
       }
     },
     {
@@ -145,10 +145,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/routing/network.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 1749423,
+      "byte_size": 1746306,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "f0cb0aa76a4a180cf75801449723d25415fdc48dd6c3daf9bc0b6798478e31af"
+        "value": "7a4f987a524bb82d40782537f62099b4cc8ecbd8f8669c57dea060da1bc61074"
       }
     },
     {
@@ -157,10 +157,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/routing/network.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 7669910,
+      "byte_size": 7665305,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "8cbbfb8c40286155cdb89bc4d38af560b9a58e16b4e0fe1e0d91bb88b19d10e1"
+        "value": "09219c7439dcc73ff8394dbbb163508e766d895ff3dfc80dff5991c35973b59e"
       }
     },
     {
@@ -172,7 +172,7 @@
       "byte_size": 3922,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "080532b2a3d008e17f0a254018abec6cb56764e7a3cd87397f987ed81c427779"
+        "value": "dc6548fa50172b9e68dd5730746135b3c72ea053ae806783dfc6b4e322228461"
       }
     },
     {
@@ -181,10 +181,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/routing/slope_cache.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 3037184,
+      "byte_size": 3036263,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "335d840527d29ffcfdbe7298b602b9cdf3f4bbdecb140c2e4e04eea491e2bd50"
+        "value": "17e55eff8ab0edc0a688b3c2f6b0fe481a0cd125253e003401b49a1f8789803b"
       }
     },
     {
@@ -196,7 +196,7 @@
       "byte_size": 218,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "3b7a349e106d7feda293cd0d597044c5a52f72be7cf101e74948b363109317c8"
+        "value": "929c4a66705baa4f1cedf728079bb09aad304c6ca9a2f269de7dece2763debdc"
       }
     }
   ],

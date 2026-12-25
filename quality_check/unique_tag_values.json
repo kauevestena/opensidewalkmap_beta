@@ -2000,7 +2000,6 @@
             "Rua Adelino Vessossi",
             "Rua Maria Sena da Mota",
             "Rua Raimundo Becker",
-            "Moradas do Parque",
             "Rua Romano Pizzato",
             "Montmartre Residências",
             "Rua Fauser Abdo Calil",
@@ -2185,7 +2184,6 @@
             "Residencial Mercês III",
             "Residencial Mercês",
             "Condomínio Parque das Pedras II",
-            "Condomínio Reserva do Bosque",
             "Rua Edson Campos Matesich",
             "Condomínio Castel Gandolfo",
             "Villagio das Azaleas II",
@@ -2246,7 +2244,6 @@
             "Ciclovia Marechal Floriano Peixoto",
             "Rua José Rissato",
             "Avenida Nossa Senhora da Penha",
-            "Acesso a escola",
             "Galeria Ritz",
             "Harmony Village Condominium",
             "Travessa Oliveira Bello",
@@ -2342,7 +2339,6 @@
             "Rua Vitória da Conquista",
             "Rua Alvino Carlos de Sousa",
             "Rua Deputado Agostinho Rodrigues",
-            "Rua Cezário Curial",
             "Rua Antônio Scheidt",
             "Rua Helena Tortato",
             "Rua Major-Brigadeiro do Ar Moacir Valporto de Sá",
@@ -2977,8 +2973,7 @@
         ],
         "trail_visibility": [
             "good",
-            "intermediate",
-            "excellent"
+            "intermediate"
         ],
         "bridge:name": [
             "Viaduto Marechal Floriano Peixoto"

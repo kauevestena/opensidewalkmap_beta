@@ -3,7 +3,7 @@
   "display_source_layer": "routing",
   "display_tiles_filename": "network.pmtiles",
   "distance_profile_id": "distance",
-  "graph_byte_size": 4390304,
+  "graph_byte_size": 4387692,
   "graph_filename": "network.oswmg",
   "graph_profile_order": [
     "distance",
@@ -12,7 +12,7 @@
     "elderly"
   ],
   "graph_schema_version": 2,
-  "graph_sha256": "9767e753999324ab63cf611f15a25ba65932b32e2cbc0d22ed7b3cd4cb66d942",
+  "graph_sha256": "22797be878cda45826dce182bb91c8de869c56c91f05917a33628b779fa6ca7d",
   "profiles": {
     "blind": {
       "cost": {

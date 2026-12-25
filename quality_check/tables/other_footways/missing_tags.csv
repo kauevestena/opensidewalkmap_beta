@@ -285,7 +285,6 @@ osm_id,feat_type,key,value,commentary
 161869199,way,surface,MISSING,Surface tag is recommended to assess accessibility
 161880730,way,surface,MISSING,Surface tag is recommended to assess accessibility
 161882430,way,surface,MISSING,Surface tag is recommended to assess accessibility
-162042920,way,surface,MISSING,Surface tag is recommended to assess accessibility
 162220971,way,surface,MISSING,Surface tag is recommended to assess accessibility
 162228627,way,surface,MISSING,Surface tag is recommended to assess accessibility
 162787280,way,surface,MISSING,Surface tag is recommended to assess accessibility
@@ -950,7 +949,6 @@ osm_id,feat_type,key,value,commentary
 390661084,way,surface,MISSING,Surface tag is recommended to assess accessibility
 390661086,way,surface,MISSING,Surface tag is recommended to assess accessibility
 390661087,way,surface,MISSING,Surface tag is recommended to assess accessibility
-390661097,way,surface,MISSING,Surface tag is recommended to assess accessibility
 390666367,way,surface,MISSING,Surface tag is recommended to assess accessibility
 390666402,way,surface,MISSING,Surface tag is recommended to assess accessibility
 390666403,way,surface,MISSING,Surface tag is recommended to assess accessibility
@@ -2243,8 +2241,6 @@ osm_id,feat_type,key,value,commentary
 939804357,way,surface,MISSING,Surface tag is recommended to assess accessibility
 939804358,way,surface,MISSING,Surface tag is recommended to assess accessibility
 940634039,way,surface,MISSING,Surface tag is recommended to assess accessibility
-940697603,way,surface,MISSING,Surface tag is recommended to assess accessibility
-940697604,way,surface,MISSING,Surface tag is recommended to assess accessibility
 940702861,way,surface,MISSING,Surface tag is recommended to assess accessibility
 940880228,way,surface,MISSING,Surface tag is recommended to assess accessibility
 940880229,way,surface,MISSING,Surface tag is recommended to assess accessibility
@@ -2424,7 +2420,6 @@ osm_id,feat_type,key,value,commentary
 975789665,way,surface,MISSING,Surface tag is recommended to assess accessibility
 975789672,way,surface,MISSING,Surface tag is recommended to assess accessibility
 975885184,way,surface,MISSING,Surface tag is recommended to assess accessibility
-975931292,way,surface,MISSING,Surface tag is recommended to assess accessibility
 975973383,way,surface,MISSING,Surface tag is recommended to assess accessibility
 975977709,way,surface,MISSING,Surface tag is recommended to assess accessibility
 975977711,way,surface,MISSING,Surface tag is recommended to assess accessibility
@@ -4163,3 +4158,7 @@ osm_id,feat_type,key,value,commentary
 1588514937,way,surface,MISSING,Surface tag is recommended to assess accessibility
 1588982835,way,surface,MISSING,Surface tag is recommended to assess accessibility
 1596115914,way,surface,MISSING,Surface tag is recommended to assess accessibility
+1597313186,way,surface,MISSING,Surface tag is recommended to assess accessibility
+1597354007,way,surface,MISSING,Surface tag is recommended to assess accessibility
+1597354008,way,surface,MISSING,Surface tag is recommended to assess accessibility
+1597354009,way,surface,MISSING,Surface tag is recommended to assess accessibility
