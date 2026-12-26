@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-25T15:15:57+00:00",
+    "updated": "2026-12-26T00:02:26+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-24T21:21:14Z",
-      "Data Pre-Processing": "2026-12-25T15:14:03Z",
+      "Data Fetching": "2026-12-25T21:21:35Z",
+      "Data Pre-Processing": "2026-12-26T00:00:07Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-25T15:15:57Z",
+      "Statistical Charts": "2026-12-26T00:02:26Z",
       "Wiki check for keys": "2026-12-20T14:26:14Z",
-      "Data Quality Tool": "2026-12-25T15:15:07Z",
+      "Data Quality Tool": "2026-12-26T00:01:27Z",
       "Versioning Data": "2026-12-20T14:23:50Z",
-      "Completeness Analysis": "2026-12-25T15:15:40Z",
+      "Completeness Analysis": "2026-12-26T00:02:13Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
-      "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-24T15:10:17Z"
+      "OSWM Codebase Revision": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769",
+      "Pipeline Success": "2026-12-25T15:20:50Z"
     }
   },
   "lineage": {
@@ -103,11 +103,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-25T15:15:57+00:00",
+    "generated_at": "2026-12-26T00:02:26+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769",
-      "commit_date": "2026-12-24T19:54:02-03:00"
+      "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
+      "commit_date": "2026-12-25T20:54:58-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -118,10 +118,10 @@
     "download_url": "https://kauevestena.github.io/opensidewalkmap_beta/data/tiles/potential_footways.pmtiles",
     "media_type": "application/vnd.pmtiles",
     "format": "PMTiles",
-    "byte_size": 10168600,
+    "byte_size": 10181271,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "73d1818cec4ea29eed7fc921a4461b65b2b720f4b98f7d7a8bdc4a5290b94ae2"
+      "value": "00cebfb0a49da0a503108a1de5237a25a3776d21048ba76f589894d7f672dad1"
     }
   },
   "links": [
