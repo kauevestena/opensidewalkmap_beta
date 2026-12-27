@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-26T00:07:35+00:00",
+    "updated": "2026-12-27T14:46:33+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-25T21:21:35Z",
-      "Data Pre-Processing": "2026-12-26T00:00:07Z",
+      "Data Fetching": "2026-12-26T21:21:21Z",
+      "Data Pre-Processing": "2026-12-27T14:44:43Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-26T00:02:26Z",
+      "Statistical Charts": "2026-12-27T14:46:33Z",
       "Wiki check for keys": "2026-12-20T14:26:14Z",
-      "Data Quality Tool": "2026-12-26T00:01:27Z",
+      "Data Quality Tool": "2026-12-27T14:45:47Z",
       "Versioning Data": "2026-12-20T14:23:50Z",
-      "Completeness Analysis": "2026-12-26T00:02:13Z",
+      "Completeness Analysis": "2026-12-27T14:46:21Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
-      "Pipeline Success": "2026-12-26T00:07:35Z"
+      "Pipeline Success": "2026-12-26T14:22:45Z"
     }
   },
   "lineage": {
@@ -105,7 +105,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-26T00:07:35+00:00",
+    "generated_at": "2026-12-27T14:46:33+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
@@ -124,7 +124,7 @@
       "byte_size": 42188,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "2f42ea959a49517299f61f9b190a361ac30ffb8ecbbbb42d4ababd4f9e70d21e"
+        "value": "12813c2831f92ab26a444de50bafb44d77d1da50580f0e6456f4b05bfca25f1f"
       }
     },
     {
@@ -133,10 +133,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/data_quality/disjointed/kerbs_disjointed.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 32044,
+      "byte_size": 32045,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "08886609b1d03d229993a37329f8ec51cc43e21606d28ec708c118dc38413219"
+        "value": "ad7da7062405622f1de552f9213e01f953be8bc09892ba43e8292abcee6257c4"
       }
     }
   ],

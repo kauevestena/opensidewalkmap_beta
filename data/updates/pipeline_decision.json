@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-26T14:20:47Z",
-  "mode": "skip",
-  "reason": "no_osm_changes",
+  "checked_at": "2026-12-27T14:44:27Z",
+  "mode": "generate",
+  "reason": "unpublished_replication_checkpoint",
   "watcher_status": 0,
   "force": false,
   "current_codebase_revision": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",

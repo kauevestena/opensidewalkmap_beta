@@ -70,19 +70,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-26T00:07:35+00:00",
+    "updated": "2026-12-27T14:46:33+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-25T21:21:35Z",
-      "Data Pre-Processing": "2026-12-26T00:00:07Z",
+      "Data Fetching": "2026-12-26T21:21:21Z",
+      "Data Pre-Processing": "2026-12-27T14:44:43Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-26T00:02:26Z",
+      "Statistical Charts": "2026-12-27T14:46:33Z",
       "Wiki check for keys": "2026-12-20T14:26:14Z",
-      "Data Quality Tool": "2026-12-26T00:01:27Z",
+      "Data Quality Tool": "2026-12-27T14:45:47Z",
       "Versioning Data": "2026-12-20T14:23:50Z",
-      "Completeness Analysis": "2026-12-26T00:02:13Z",
+      "Completeness Analysis": "2026-12-27T14:46:21Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
-      "Pipeline Success": "2026-12-26T00:07:35Z"
+      "Pipeline Success": "2026-12-26T14:22:45Z"
     }
   },
   "lineage": {
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-26T00:07:35+00:00",
+    "generated_at": "2026-12-27T14:46:33+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
@@ -118,10 +118,10 @@
     "download_url": "https://kauevestena.github.io/opensidewalkmap_beta/data/tiles/stairways.pmtiles",
     "media_type": "application/vnd.pmtiles",
     "format": "PMTiles",
-    "byte_size": 2084926,
+    "byte_size": 2101191,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "2d084c9615910b49e279c0fec142e925ac853766559ba303b406cb333a7fbdd1"
+      "value": "5ecd81c65d0d2baddc2ee28319daf6944f414757500066103421c1666facadb9"
     }
   },
   "links": [

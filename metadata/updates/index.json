@@ -65,19 +65,19 @@
     "geometry": "https://kauevestena.github.io/opensidewalkmap_beta/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-26T00:07:35+00:00",
+    "updated": "2026-12-27T14:46:33+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-25T21:21:35Z",
-      "Data Pre-Processing": "2026-12-26T00:00:07Z",
+      "Data Fetching": "2026-12-26T21:21:21Z",
+      "Data Pre-Processing": "2026-12-27T14:44:43Z",
       "Webmap Generation": "28/08/2024 07:33:01",
-      "Statistical Charts": "2026-12-26T00:02:26Z",
+      "Statistical Charts": "2026-12-27T14:46:33Z",
       "Wiki check for keys": "2026-12-20T14:26:14Z",
-      "Data Quality Tool": "2026-12-26T00:01:27Z",
+      "Data Quality Tool": "2026-12-27T14:45:47Z",
       "Versioning Data": "2026-12-20T14:23:50Z",
-      "Completeness Analysis": "2026-12-26T00:02:13Z",
+      "Completeness Analysis": "2026-12-27T14:46:21Z",
       "Completeness Analysis (Alt)": "17/07/2026 13:23:15",
       "OSWM Codebase Revision": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
-      "Pipeline Success": "2026-12-26T00:07:35Z"
+      "Pipeline Success": "2026-12-26T14:22:45Z"
     }
   },
   "lineage": {
@@ -100,7 +100,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-26T00:07:35+00:00",
+    "generated_at": "2026-12-27T14:46:33+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
@@ -119,7 +119,7 @@
       "byte_size": 329,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "a2ef04beb460babcbc6d8d6c91189e9dd8d18dd37604d726250567b32582e478"
+        "value": "4c3dd7d9899984b48f434abf53e611ca5a20659fa8bcf746f12b2825d0c924ac"
       }
     },
     {
@@ -143,7 +143,7 @@
       "byte_size": 3709,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "5a7dcaac1480faf99bdee73c2c415bfe8ec43912a2cbcd3141c6a85cdee7df22"
+        "value": "e0c4b394d2a04332b8528d352e17654e2e9f2fbc92345d1273ccdabed9542342"
       }
     },
     {
@@ -152,10 +152,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/updates/pipeline_decision.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 353,
+      "byte_size": 377,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "90e019d11ace1da1995f883f4a334b5014dfc83c21f6489cf2f9cbb46e07e376"
+        "value": "4386afc6f54e2ce96458181f0fb7933a5ab46f4f99d85d3df64c582b6f15ce6d"
       }
     },
     {
@@ -164,10 +164,10 @@
       "metadata": "https://kauevestena.github.io/opensidewalkmap_beta/metadata/updates/registry.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 577,
+      "byte_size": 576,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e7e373c384a8bba7ebbb260e2bb88fe0fa5cf573fdebcbfba49d7a407b70ad37"
+        "value": "03b06d581f34d663755b01cea47fa34b8e3be0955bad4d46ba3584223ffc7af3"
       }
     },
     {
