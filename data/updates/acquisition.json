@@ -1,8 +1,8 @@
 {
     "provider": "geofabrik_city_replication",
     "source_url": "https://download.geofabrik.de/south-america/brazil/sul/updates",
-    "sequence": 2564,
-    "sha256": "3469594979df97393cf00f800c75c4e635db7b58db87757a6670701112663778",
-    "snapshot_timestamp": "2026-12-26T21:21:21Z",
-    "acquired_at": "2026-12-27T14:44:38Z"
+    "sequence": 2566,
+    "sha256": "61c78b2901135766d416340482caabfb9a7b6ec9d5fa1387c63facbd57fa79f7",
+    "snapshot_timestamp": "2026-12-28T21:21:02Z",
+    "acquired_at": "2026-12-29T15:56:24Z"
 }

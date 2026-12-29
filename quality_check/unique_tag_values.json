@@ -1901,7 +1901,6 @@
             "Rua João do Couto Satyro",
             "Rua Monte Hermon",
             "Rua José Afonso Cordeiro",
-            "Rua Cambé",
             "Rua da Cidadania CIC",
             "Condomínio Parque das Amoreiras",
             "Rua Engenheiro Lourival Maciel",
@@ -2447,6 +2446,7 @@
             "Acesso Neno Grande",
             "Rua Thadeu Opolski",
             "Acesso Senador Amaury Silva",
+            "Rua Paulo Kulik",
             "Rua Maria Josephina Monteiro Franco",
             "Rua Roma",
             "Rua Eduardo Polak",
@@ -3045,6 +3045,9 @@
         ],
         "fixme": [
             "Checar se é aqui mesmo o acesso"
+        ],
+        "check_date:sidewalk": [
+            "2026-12-26"
         ],
         "type": [
             "multipolygon"

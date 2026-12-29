@@ -255,6 +255,7 @@
         "source:alt_name",
         "driving_side",
         "fixme",
+        "check_date:sidewalk",
         "type"
     ]
 }
