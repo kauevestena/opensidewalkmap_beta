@@ -2464,7 +2464,8 @@
             "Rua Desembargador Vieira Cavalcanti",
             "Rua Duarte Cesino de Medeiros",
             "Rua Edgard Lickfeldt",
-            "Rua Jacob Bertinato"
+            "Rua Jacob Bertinato",
+            "Rua Humberto Cezarino"
         ],
         "wheelchair": [
             "yes",
@@ -3047,7 +3048,8 @@
             "Checar se é aqui mesmo o acesso"
         ],
         "check_date:sidewalk": [
-            "2026-12-26"
+            "2026-12-26",
+            "2026-12-31"
         ],
         "type": [
             "multipolygon"

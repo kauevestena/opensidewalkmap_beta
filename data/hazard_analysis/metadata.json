@@ -1,12 +1,12 @@
 {
   "edge_kind_counts": {
     "crossing": 2098,
-    "footway": 6501,
+    "footway": 6502,
     "sidewalk": 8254,
     "stairs": 373
   },
-  "feature_count": 17226,
-  "generated_at": "2026-12-31T15:34:31.587707+00:00",
+  "feature_count": 17227,
+  "generated_at": "2027-01-01T15:59:45.954782+00:00",
   "profile_audit": {
     "blind": {
       "most_common_decisive_rules": {
@@ -14,7 +14,7 @@
         "crossing_tactile_no": 123,
         "downhill_5_to_8_33": 2078,
         "downhill_8_33_to_12_5": 1116,
-        "downhill_over_12_5": 679,
+        "downhill_over_12_5": 680,
         "smoothness_bad": 217,
         "surface_cobble_sett": 850,
         "surface_grass": 40,
@@ -25,11 +25,11 @@
         "0": 11762,
         "1": 2240,
         "2": 2390,
-        "3": 821,
+        "3": 822,
         "4": 13
       },
       "status_counts": {
-        "hazard_detected": 5464,
+        "hazard_detected": 5465,
         "insufficient_data": 10958,
         "no_detected_hazard": 804
       }
@@ -45,17 +45,17 @@
         "surface_cobble_sett": 764,
         "uphill_5_to_8_33": 1132,
         "uphill_8_33_to_12_5": 613,
-        "uphill_over_12_5": 350
+        "uphill_over_12_5": 351
       },
       "severity_counts": {
         "0": 11702,
         "1": 16,
         "2": 3148,
         "3": 1669,
-        "4": 691
+        "4": 692
       },
       "status_counts": {
-        "hazard_detected": 5524,
+        "hazard_detected": 5525,
         "insufficient_data": 10900,
         "no_detected_hazard": 802
       }
@@ -71,17 +71,17 @@
         "surface_cobble_sett": 785,
         "uphill_5_to_8_33": 1167,
         "uphill_8_33_to_12_5": 613,
-        "uphill_over_12_5": 350
+        "uphill_over_12_5": 351
       },
       "severity_counts": {
         "0": 11720,
         "1": 3597,
         "2": 1218,
-        "3": 686,
+        "3": 687,
         "4": 5
       },
       "status_counts": {
-        "hazard_detected": 5506,
+        "hazard_detected": 5507,
         "insufficient_data": 10914,
         "no_detected_hazard": 806
       }
@@ -97,17 +97,17 @@
         "surface_ground_earth_dirt": 116,
         "uphill_5_to_8_33": 1051,
         "uphill_8_33_to_12_5": 580,
-        "uphill_over_12_5": 651
+        "uphill_over_12_5": 652
       },
       "severity_counts": {
         "0": 11696,
         "1": 0,
         "2": 2169,
         "3": 2122,
-        "4": 1239
+        "4": 1240
       },
       "status_counts": {
-        "hazard_detected": 5530,
+        "hazard_detected": 5531,
         "insufficient_data": 10901,
         "no_detected_hazard": 795
       }
@@ -117,7 +117,7 @@
   "ruleset_version": "0.1.0",
   "schema_version": 1,
   "slope_source_counts": {
-    "copernicus_glo30": 17211,
+    "copernicus_glo30": 17212,
     "copernicus_glo90": 2,
     "direct_osm_numeric": 13
   },
