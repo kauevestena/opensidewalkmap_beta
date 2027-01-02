@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Curitiba",
-    "generated_at": "2027-01-01T15:58:22.764332+00:00",
+    "generated_at": "2027-01-02T14:45:46.681879+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -776,10 +776,10 @@
             "unknown": 1,
             "unknownPercent": 0.0,
             "invalid": 0,
-            "min": 0.013689,
-            "max": 22.395619,
-            "mean": 3.775476,
-            "median": 4.060233,
+            "min": 0.016427,
+            "max": 22.398357,
+            "mean": 3.778214,
+            "median": 4.062971,
             "bins": [
                 {
                     "label": "0–<2",
